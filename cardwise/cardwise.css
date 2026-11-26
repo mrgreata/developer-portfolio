@@ -1,0 +1,125 @@
+.cardwise-page {
+  --bg: #f8faf9;
+  --brand: #24566b;
+  --brand-2: #174357;
+  --muted: #4a6068;
+  --line: #cbd9de;
+  --surface: #e6f2f5;
+}
+
+.cardwise-header,
+.cardwise-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: .5rem 2rem;
+  padding-block: 1rem;
+}
+
+.cardwise-header {
+  border-bottom: 1px solid var(--line);
+}
+
+.cardwise-header nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .35rem 1rem;
+}
+
+.cardwise-header nav a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+
+.cardwise-header nav a:hover,
+.cardwise-header [aria-current="page"],
+.cardwise-copy a,
+.cardwise-footer a {
+  color: var(--brand);
+  text-decoration: underline;
+  text-underline-offset: .25em;
+}
+
+.cardwise-language {
+  padding-inline: .75rem;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+}
+
+.cardwise-main {
+  max-width: 880px;
+  padding-bottom: clamp(3rem, 8vw, 6rem);
+}
+
+.cardwise-intro {
+  padding-block: clamp(3rem, 9vw, 7rem) clamp(2rem, 6vw, 4rem);
+  border-bottom: 1px solid var(--line);
+}
+
+.cardwise-intro h1 {
+  font-size: clamp(2.45rem, 7vw, 5rem);
+  letter-spacing: -.06em;
+  line-height: 1.04;
+}
+
+.cardwise-intro p {
+  max-width: 60ch;
+  margin-block: 1rem;
+  font-size: 1.125rem;
+}
+
+.cardwise-intro .cardwise-date {
+  margin-bottom: 0;
+  color: var(--muted);
+  font-size: 1rem;
+}
+
+.cardwise-copy {
+  margin-top: clamp(2rem, 6vw, 4rem);
+  overflow-wrap: anywhere;
+}
+
+.cardwise-copy h2 {
+  font-size: clamp(1.45rem, 4vw, 2.2rem);
+  margin-bottom: .75rem;
+}
+
+.cardwise-policy-section + .cardwise-policy-section {
+  margin-top: 2rem;
+}
+
+.cardwise-faq details {
+  border-bottom: 1px solid var(--line);
+}
+
+.cardwise-faq details:first-of-type {
+  border-top: 1px solid var(--line);
+}
+
+.cardwise-faq summary {
+  min-height: 44px;
+  padding-block: 1rem;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.cardwise-contact {
+  padding: clamp(1.25rem, 4vw, 2rem);
+  border-radius: .75rem;
+  background: var(--surface);
+}
+
+.cardwise-contact p {
+  margin: 0;
+}
+
+.cardwise-page .btn {
+  transition: none;
+}
+
+.cardwise-page .btn:active {
+  transform: none;
+}

@@ -3,9 +3,10 @@ const assert=require('node:assert/strict');
 const fs=require('node:fs');
 const path=require('node:path');
 const root=path.join(__dirname,'..');
+const cardwiseRoutes=['cardwise/privacy','cardwise/support','en/cardwise/privacy','en/cardwise/support'];
 const pages=['index.html','en/index.html','partner/index.html','ueber-uns/index.html','en/about/index.html','oeffentlicher-bereich/index.html','gemeinden/index.html','leistungen/webentwicklung/index.html','leistungen/webapps/index.html','leistungen/tracking/index.html','projekte/fontwise/index.html','projekte/kebappreis/index.html','maschi/privacy/index.html','maschi/support/index.html','en/maschi/privacy/index.html','en/maschi/support/index.html','404.html'];
 test('public pages have existing local assets, routes and fragment targets',()=>{
-  for(const page of pages){
+  for(const page of [...pages,...cardwiseRoutes.map(route=>route+'/index.html')]){
     const source=fs.readFileSync(path.join(root,page),'utf8');
     for(const [,url] of source.matchAll(/(?:href|src)="([^"]+)"/g)){
       if(/^(?:[a-z]+:|\/\/)/i.test(url))continue;
@@ -105,7 +106,9 @@ test('language alternates are reciprocal and match the sitemap',()=>{
     ['index.html','en/index.html','https://marlongreta.at/','https://marlongreta.at/en/'],
     ['ueber-uns/index.html','en/about/index.html','https://marlongreta.at/ueber-uns/','https://marlongreta.at/en/about/'],
     ['maschi/privacy/index.html','en/maschi/privacy/index.html','https://marlongreta.at/maschi/privacy/','https://marlongreta.at/en/maschi/privacy/'],
-    ['maschi/support/index.html','en/maschi/support/index.html','https://marlongreta.at/maschi/support/','https://marlongreta.at/en/maschi/support/']
+    ['maschi/support/index.html','en/maschi/support/index.html','https://marlongreta.at/maschi/support/','https://marlongreta.at/en/maschi/support/'],
+    ['cardwise/privacy/index.html','en/cardwise/privacy/index.html','https://marlongreta.at/cardwise/privacy/','https://marlongreta.at/en/cardwise/privacy/'],
+    ['cardwise/support/index.html','en/cardwise/support/index.html','https://marlongreta.at/cardwise/support/','https://marlongreta.at/en/cardwise/support/']
   ];
   const sitemap=fs.readFileSync(path.join(root,'sitemap.xml'),'utf8');
   for(const [deFile,enFile,deUrl,enUrl] of pairs){

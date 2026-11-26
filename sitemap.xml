@@ -55,4 +55,28 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://marlongreta.at/en/maschi/support/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://marlongreta.at/maschi/support/" />
   </url>
+  <url>
+    <loc>https://marlongreta.at/cardwise/privacy/</loc><lastmod>2026-11-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="de-AT" href="https://marlongreta.at/cardwise/privacy/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://marlongreta.at/en/cardwise/privacy/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://marlongreta.at/cardwise/privacy/" />
+  </url>
+  <url>
+    <loc>https://marlongreta.at/cardwise/support/</loc><lastmod>2026-11-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="de-AT" href="https://marlongreta.at/cardwise/support/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://marlongreta.at/en/cardwise/support/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://marlongreta.at/cardwise/support/" />
+  </url>
+  <url>
+    <loc>https://marlongreta.at/en/cardwise/privacy/</loc><lastmod>2026-11-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="de-AT" href="https://marlongreta.at/cardwise/privacy/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://marlongreta.at/en/cardwise/privacy/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://marlongreta.at/cardwise/privacy/" />
+  </url>
+  <url>
+    <loc>https://marlongreta.at/en/cardwise/support/</loc><lastmod>2026-11-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="de-AT" href="https://marlongreta.at/cardwise/support/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://marlongreta.at/en/cardwise/support/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://marlongreta.at/cardwise/support/" />
+  </url>
 </urlset>
