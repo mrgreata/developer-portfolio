@@ -1147,6 +1147,368 @@ summary:hover,.nav a:not(.primary):hover {
   .live-companies { padding-top:1.6rem; }
 }
 
+/* Maschi App Store pages */
+.maschi-page {
+  --bg:#f7f5ed;
+  --text:#111713;
+  --muted:#53645a;
+  --brand:#254a38;
+  --brand-2:#183426;
+  --line:#cbd8cc;
+  --surface:#ddeecf;
+  --dark:#111713;
+  background:var(--bg);
+}
+.maschi-page a:focus-visible,
+.maschi-page summary:focus-visible {
+  outline:3px solid #b6d3c1;
+  outline-offset:4px;
+}
+.maschi-header {
+  min-height:92px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:1.5rem;
+  border-bottom:1px solid var(--line);
+}
+.maschi-brand {
+  display:flex;
+  align-items:baseline;
+  gap:.75rem;
+  min-height:44px;
+}
+.maschi-brand small {
+  color:var(--muted);
+  font-size:.78rem;
+  letter-spacing:.08em;
+  text-transform:uppercase;
+}
+.maschi-header nav {
+  display:flex;
+  align-items:center;
+  justify-content:flex-end;
+  flex-wrap:wrap;
+  gap:.35rem 1.25rem;
+}
+.maschi-header nav a {
+  min-height:44px;
+  display:inline-flex;
+  align-items:center;
+  font-size:.9rem;
+  font-weight:500;
+}
+.maschi-header nav a:hover,
+.maschi-header nav a[aria-current="page"] {
+  color:var(--brand);
+  text-decoration:underline;
+  text-decoration-thickness:1px;
+  text-underline-offset:6px;
+}
+.maschi-language {
+  border:1px solid var(--line);
+  border-radius:999px;
+  padding:.2rem .8rem;
+}
+.maschi-main {
+  max-width:1120px;
+  padding-bottom:clamp(4rem,8vw,7rem);
+}
+.maschi-hero {
+  display:grid;
+  grid-template-columns:minmax(0,1.4fr) minmax(250px,.6fr);
+  gap:clamp(2rem,6vw,6rem);
+  align-items:end;
+  padding-block:clamp(4rem,9vw,8rem) clamp(3.5rem,7vw,6rem);
+  border-bottom:1px solid var(--line);
+}
+.maschi-kicker {
+  margin-bottom:1rem;
+  color:var(--brand);
+  font-size:.76rem;
+  font-weight:600;
+  letter-spacing:.12em;
+  text-transform:uppercase;
+}
+.maschi-hero h1 {
+  max-width:760px;
+  font-size:clamp(3.25rem,8vw,6.8rem);
+  line-height:.92;
+  letter-spacing:-.07em;
+}
+.maschi-hero h1 em {
+  color:var(--brand);
+}
+.maschi-lead {
+  max-width:600px;
+  margin:1.6rem 0 0;
+  font-size:clamp(1.08rem,2vw,1.3rem);
+  line-height:1.55;
+}
+.maschi-hero-note {
+  padding:1.5rem;
+  border:1px solid var(--line);
+  border-radius:18px;
+  background:#fff9;
+}
+.maschi-hero-note strong,
+.maschi-hero-note span {
+  display:block;
+}
+.maschi-hero-note strong {
+  margin-bottom:.55rem;
+  font-size:1.05rem;
+}
+.maschi-hero-note span {
+  color:var(--muted);
+  font-size:.9rem;
+}
+.maschi-facts {
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:1px;
+  margin:0;
+  border-bottom:1px solid var(--line);
+  background:var(--line);
+}
+.maschi-fact {
+  padding:2rem clamp(1rem,3vw,2.2rem);
+  background:var(--bg);
+}
+.maschi-fact strong,
+.maschi-fact span {
+  display:block;
+}
+.maschi-fact strong {
+  margin-bottom:.35rem;
+  font-size:1.02rem;
+}
+.maschi-fact span {
+  color:var(--muted);
+  font-size:.9rem;
+}
+.maschi-content {
+  display:grid;
+  grid-template-columns:220px minmax(0,1fr);
+  gap:clamp(2rem,7vw,7rem);
+  padding-top:clamp(3.5rem,7vw,6rem);
+}
+.maschi-toc {
+  position:sticky;
+  top:2rem;
+  align-self:start;
+}
+.maschi-toc p {
+  margin-bottom:.8rem;
+  color:var(--muted);
+  font-size:.72rem;
+  font-weight:600;
+  letter-spacing:.1em;
+  text-transform:uppercase;
+}
+.maschi-toc a {
+  display:block;
+  padding:.35rem 0;
+  color:var(--muted);
+  font-size:.9rem;
+}
+.maschi-toc a:hover {
+  color:var(--brand);
+}
+.maschi-article {
+  min-width:0;
+}
+.maschi-section {
+  padding:0 0 clamp(3rem,6vw,5rem);
+  scroll-margin-top:2rem;
+}
+.maschi-section + .maschi-section {
+  padding-top:clamp(3rem,6vw,5rem);
+  border-top:1px solid var(--line);
+}
+.maschi-section h2 {
+  max-width:700px;
+  margin-bottom:1.4rem;
+  font-size:clamp(2rem,4.5vw,3.35rem);
+}
+.maschi-section h3 {
+  margin:2rem 0 .7rem;
+  font-size:1.18rem;
+}
+.maschi-section p,
+.maschi-section li {
+  max-width:720px;
+}
+.maschi-section ul,
+.maschi-section ol {
+  margin:1rem 0 0;
+  padding-left:1.25rem;
+}
+.maschi-section li + li {
+  margin-top:.6rem;
+}
+.maschi-steps {
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:1rem;
+  margin-top:2rem;
+}
+.maschi-step {
+  min-width:0;
+  padding:1.5rem;
+  border:1px solid var(--line);
+  border-radius:16px;
+  background:#fff9;
+}
+.maschi-step span {
+  display:block;
+  margin-bottom:1rem;
+  color:var(--brand);
+  font-size:.75rem;
+  font-weight:600;
+  letter-spacing:.08em;
+  text-transform:uppercase;
+}
+.maschi-step h3 {
+  margin:0 0 .65rem;
+}
+.maschi-step p {
+  margin:0;
+  color:var(--muted);
+}
+.maschi-faq details {
+  border-top:1px solid var(--line);
+}
+.maschi-faq details:last-child {
+  border-bottom:1px solid var(--line);
+}
+.maschi-faq summary {
+  min-height:60px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:1rem;
+  padding:.75rem 0;
+  cursor:pointer;
+  font-weight:600;
+  list-style:none;
+}
+.maschi-faq summary::-webkit-details-marker {
+  display:none;
+}
+.maschi-faq summary::after {
+  content:"+";
+  color:var(--brand);
+  font-size:1.35rem;
+  font-weight:400;
+}
+.maschi-faq details[open] summary::after {
+  content:"−";
+}
+.maschi-faq details p {
+  padding:0 2rem 1.3rem 0;
+  color:var(--muted);
+}
+.maschi-contact {
+  padding:clamp(2rem,5vw,3.5rem);
+  border-radius:24px;
+  background:var(--brand);
+  color:#f7f5ed;
+}
+.maschi-contact h2 {
+  color:#f7f5ed;
+}
+.maschi-contact p {
+  color:#ddeecf;
+}
+.maschi-contact .btn {
+  border-color:#ddeecf66;
+  background:#ddeecf;
+  color:#111713;
+}
+.maschi-contact .btn:hover {
+  background:#f7f5ed;
+}
+.maschi-meta {
+  color:var(--muted);
+  font-size:.88rem;
+}
+.maschi-code {
+  overflow-wrap:anywhere;
+  font-family:ui-monospace,SFMono-Regular,Menlo,monospace;
+  font-size:.88em;
+}
+.maschi-footer {
+  min-height:100px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:1rem;
+  border-top:1px solid var(--line);
+  color:var(--muted);
+  font-size:.85rem;
+}
+.maschi-footer a {
+  text-decoration:underline;
+  text-underline-offset:4px;
+}
+@media(max-width:780px) {
+  .maschi-header {
+    align-items:flex-start;
+    flex-direction:column;
+    padding-block:1.1rem;
+  }
+  .maschi-header nav {
+    width:100%;
+    justify-content:flex-start;
+  }
+  .maschi-hero {
+    grid-template-columns:1fr;
+  }
+  .maschi-hero-note {
+    max-width:440px;
+  }
+  .maschi-content {
+    grid-template-columns:1fr;
+  }
+  .maschi-toc {
+    position:static;
+    display:flex;
+    flex-wrap:wrap;
+    gap:.1rem 1.1rem;
+    padding-bottom:1.25rem;
+    border-bottom:1px solid var(--line);
+  }
+  .maschi-toc p {
+    width:100%;
+  }
+}
+@media(max-width:560px) {
+  .maschi-brand {
+    width:100%;
+    justify-content:space-between;
+  }
+  .maschi-brand small {
+    font-size:.68rem;
+  }
+  .maschi-header nav {
+    gap:.2rem 1rem;
+  }
+  .maschi-hero h1 {
+    font-size:clamp(3.4rem,18vw,5rem);
+  }
+  .maschi-facts,
+  .maschi-steps {
+    grid-template-columns:1fr;
+  }
+  .maschi-footer {
+    align-items:flex-start;
+    flex-direction:column;
+    justify-content:center;
+    padding-block:1.5rem;
+  }
+}
+
 /* Reflow when visitors enlarge text independently of viewport width. */
 .nav { flex-wrap:wrap; }
 .nav nav { max-width:100%; flex-wrap:wrap; }
