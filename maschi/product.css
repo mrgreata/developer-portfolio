@@ -262,9 +262,26 @@ html:has(.maschi-product) {
 
 .maschi-screen-counter strong {
   inset-block-start: var(--number-y);
+  inline-size: 2ch;
+  block-size: 1em;
+  overflow: hidden;
+  text-align: center;
   font-size: 6.9cqi;
   font-weight: 750;
   font-variant-numeric: tabular-nums;
+}
+
+.maschi-count-roll {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 1ch;
+  justify-content: center;
+  align-items: start;
+}
+
+.maschi-count-roll > span > span {
+  display: block;
+  block-size: 1em;
 }
 
 .maschi-screen-plus {

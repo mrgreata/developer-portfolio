@@ -1,39 +1,64 @@
 {
   const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
-  const steps = [0, 100, 205, 320, 455, 610];
+  const rolls = [130, 110, 110, 125, 155, 190];
 
-  function playCount(counter) {
-    if (!counter || reducedMotion.matches || document.hidden) return;
-    const end = Number(counter.dataset.count);
-    let start;
+  async function playCount(counter) {
+    const target = counter.dataset.count;
+    const end = Number(target);
+    let previous = '0'.padStart(target.length);
 
-    function frame(now) {
-      start ??= now;
-      const elapsed = now - start;
-      const step = steps.findLastIndex(time => time <= elapsed);
-      if (step === steps.length - 1 || reducedMotion.matches || document.hidden) {
-        counter.textContent = end;
-        return;
+    for (const [index, duration] of rolls.entries()) {
+      if (reducedMotion.matches || document.hidden) break;
+
+      const next = String(Math.round(end * (index + 1) / rolls.length)).padStart(target.length);
+      const row = document.createElement('span');
+      row.className = 'maschi-count-roll';
+      counter.replaceChildren(row);
+
+      const animations = [];
+      for (const [place, digit] of Array.from(next).entries()) {
+        const strip = document.createElement('span');
+        row.append(strip);
+        if (digit === previous[place]) {
+          strip.textContent = digit;
+          continue;
+        }
+
+        for (const value of [digit, previous[place]]) {
+          const cell = document.createElement('span');
+          cell.textContent = value;
+          strip.append(cell);
+        }
+        const delay = (index === 0 ? 120 : 0) + (place === target.length - 1 ? 0 : 35);
+        const roll = strip.animate(
+          [{ transform: 'translateY(-50%)' }, { transform: 'translateY(0)' }],
+          { duration, delay, easing: 'ease-in-out', fill: 'both' }
+        );
+        animations.push(roll.finished);
       }
 
-      counter.textContent = end - steps.length + 1 + step;
-      requestAnimationFrame(frame);
+      await Promise.all(animations);
+      previous = next;
     }
 
-    requestAnimationFrame(frame);
+    counter.textContent = target;
   }
 
-  if (!reducedMotion.matches) {
-    playCount(document.querySelector('.maschi-device-hero [data-count]'));
+  if (!reducedMotion.matches && !document.hidden && 'IntersectionObserver' in window && Element.prototype.animate) {
+    const previews = document.querySelectorAll('.maschi-device-hero, .maschi-product-screen .maschi-device');
     const observer = new IntersectionObserver(entries => {
       for (const entry of entries) {
         if (!entry.isIntersecting) continue;
         observer.unobserve(entry.target);
-        playCount(entry.target.querySelector('[data-count]'));
+        entry.target.querySelectorAll('[data-count]').forEach(playCount);
       }
     }, { threshold: 0.6 });
 
-    document.querySelectorAll('.maschi-product-screen .maschi-device')
-      .forEach(watch => observer.observe(watch));
+    for (const preview of previews) {
+      preview.querySelectorAll('[data-count]').forEach(counter => {
+        counter.textContent = '0';
+      });
+      observer.observe(preview);
+    }
   }
 }
