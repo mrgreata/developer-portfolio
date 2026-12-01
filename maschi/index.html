@@ -2,7 +2,7 @@
 <html lang="de-AT">
 <head>
   <meta charset="utf-8">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
   <meta name="referrer" content="no-referrer">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Maschi – Reihenzähler für Apple Watch</title>
@@ -26,7 +26,8 @@
   <link rel="icon" href="media/app-icon.webp" type="image/webp">
   <link rel="preload" href="../fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="../style.css">
-  <link rel="stylesheet" href="product.css?v=watch">
+  <link rel="stylesheet" href="product.css?v=berry">
+  <script src="counter-preview.js" defer></script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Maschi – Reihenzähler für Apple Watch","url":"https://marlongreta.at/maschi/","inLanguage":"de-AT","about":{"@type":"SoftwareApplication","name":"Maschi","operatingSystem":"watchOS","applicationCategory":"UtilitiesApplication","image":"https://marlongreta.at/maschi/media/counter-dual.png"}}</script>
 </head>
 <body class="maschi-page maschi-product">
@@ -40,7 +41,7 @@
       <a class="maschi-language" href="../en/maschi/" lang="en" hreflang="en">English</a>
     </nav>
   </header>
-  <main class="container maschi-product-main" id="main-content">
+  <main id="main-content">
     <section class="maschi-product-hero" aria-labelledby="product-title">
       <div class="maschi-product-stage">
         <p class="maschi-product-mark"><img src="media/app-icon.webp" width="40" height="40" alt=""> Für Apple Watch</p>
@@ -49,6 +50,7 @@
           <div class="maschi-watch">
             <img class="maschi-watch-hardware" src="media/watch-graphite.webp" width="600" height="1147" alt="">
             <img class="maschi-watch-display" src="media/counter-dual.png" width="324" height="394" fetchpriority="high" alt="Maschi-Ansicht mit separaten Zählern für Reihen und Wiederholungen">
+            <span class="maschi-count-preview" data-count="53" aria-hidden="true" hidden></span>
           </div>
         </figure>
         <p class="maschi-stage-note">Zwei unabhängige Zähler</p>
@@ -59,32 +61,34 @@
         <a class="maschi-product-availability" href="#availability" lang="en">Coming soon</a>
       </div>
     </section>
-    <section class="maschi-product-section" id="screenshots" aria-labelledby="screenshots-title">
+    <section class="container maschi-product-section" id="screenshots" aria-labelledby="screenshots-title">
       <h2 id="screenshots-title">So zählt Maschi.</h2>
       <p class="maschi-gallery-note">Originale watchOS-Screenshots in einer generierten Gerätedarstellung.</p>
       <div class="maschi-product-gallery">
         <!-- Add a third figure here when a verified project overview capture is available. -->
         <figure>
+          <figcaption><h3>Ein Tipp pro Reihe</h3><p>Tippe auf Plus, sobald du eine Reihe oder Runde fertig hast. Mit Rückgängig korrigierst du einen versehentlichen Tipp.</p></figcaption>
           <div class="maschi-product-screen">
-            <div class="maschi-watch">
+            <div class="maschi-watch maschi-watch-single">
               <img class="maschi-watch-hardware" src="media/watch-graphite.webp" width="600" height="1147" alt="" loading="lazy" decoding="async">
               <img class="maschi-watch-display" src="media/counter-single.png" width="416" height="496" alt="Maschi-Ansicht mit einem Zähler auf sechs und einer großen Plus-Taste" loading="lazy" decoding="async">
+              <span class="maschi-count-preview" data-count="6" aria-hidden="true" hidden></span>
             </div>
           </div>
-          <figcaption><h3>Ein Tipp pro Reihe</h3><p>Tippe auf Plus, sobald du eine Reihe oder Runde fertig hast. Mit Rückgängig korrigierst du einen versehentlichen Tipp.</p></figcaption>
         </figure>
         <figure>
+          <figcaption><h3>Reihen und Mustersätze getrennt zählen</h3><p>Schalte einen zweiten Zähler ein, wenn du neben deinen Reihen auch Mustersätze oder Abschnitte zählen möchtest.</p></figcaption>
           <div class="maschi-product-screen">
             <div class="maschi-watch">
               <img class="maschi-watch-hardware" src="media/watch-graphite.webp" width="600" height="1147" alt="" loading="lazy" decoding="async">
               <img class="maschi-watch-display" src="media/counter-dual.png" width="324" height="394" alt="Maschi-Ansicht mit separaten Zählern für Reihen und Wiederholungen" loading="lazy" decoding="async">
+              <span class="maschi-count-preview" data-count="53" aria-hidden="true" hidden></span>
             </div>
           </div>
-          <figcaption><h3>Reihen und Mustersätze getrennt zählen</h3><p>Schalte einen zweiten Zähler ein, wenn du neben deinen Reihen auch Mustersätze oder Abschnitte zählen möchtest.</p></figcaption>
         </figure>
       </div>
     </section>
-    <section class="maschi-product-section" id="features" aria-labelledby="features-title">
+    <section class="container maschi-product-section maschi-feature-section" id="features" aria-labelledby="features-title">
       <h2 id="features-title">Funktionen</h2>
       <dl class="maschi-product-features">
         <div><dt>Projektverwaltung</dt><dd>Wechsle zwischen deinen Projekten und arbeite am gespeicherten Zählerstand weiter.</dd></div>
@@ -96,8 +100,10 @@
       </dl>
     </section>
     <section class="maschi-product-release" id="availability" aria-labelledby="availability-title">
-      <h2 id="availability-title" lang="en">Coming soon</h2>
-      <p>Maschi für Apple Watch ist noch nicht im App Store verfügbar.</p>
+      <div class="container">
+        <h2 id="availability-title" lang="en">Coming soon</h2>
+        <p>Maschi für Apple Watch ist noch nicht im App Store verfügbar.</p>
+      </div>
     </section>
   </main>
   <footer class="container maschi-footer">
