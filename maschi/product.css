@@ -169,11 +169,11 @@ html:has(.maschi-product) {
 }
 
 .maschi-device-display {
-  /* Vertical centers follow the original 324 × 394 dual-counter capture. */
+  /* Vertical centers are based on the original dual-counter capture. */
   --clock-y: 8%;
-  --project-y: 21%;
-  --number-y: 48.5%;
-  --plus-y: 68%;
+  --project-y: 18.5%;
+  --number-y: 46%;
+  --plus-y: 65.5%;
   --actions-y: 86.3%;
   --actions-height: 9.6%;
   position: absolute;
@@ -253,7 +253,7 @@ html:has(.maschi-product) {
 }
 
 .maschi-screen-label {
-  inset-block-start: 40%;
+  inset-block-start: 37.5%;
   color: #b2b4b1;
   font-size: 3.9cqi;
   letter-spacing: 0;
@@ -289,9 +289,9 @@ html:has(.maschi-product) {
 .maschi-device-single .maschi-device-display {
   /* The 416 × 496 single-counter capture has no counter label. */
   --clock-y: 10.3%;
-  --project-y: 22.4%;
-  --number-y: 42%;
-  --plus-y: 66.3%;
+  --project-y: 19.9%;
+  --number-y: 39.5%;
+  --plus-y: 63.8%;
   --actions-y: 89.2%;
   --actions-height: 7.5%;
 }
