@@ -79,4 +79,16 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://marlongreta.at/en/cardwise/support/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://marlongreta.at/cardwise/support/" />
   </url>
+  <url>
+    <loc>https://marlongreta.at/maschi/</loc><lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="de-AT" href="https://marlongreta.at/maschi/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://marlongreta.at/en/maschi/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://marlongreta.at/maschi/" />
+  </url>
+  <url>
+    <loc>https://marlongreta.at/en/maschi/</loc><lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="de-AT" href="https://marlongreta.at/maschi/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://marlongreta.at/en/maschi/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://marlongreta.at/maschi/" />
+  </url>
 </urlset>

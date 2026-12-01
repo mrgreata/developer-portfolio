@@ -1,0 +1,215 @@
+.maschi-product {
+  overflow-wrap: anywhere;
+}
+
+.maschi-product :focus-visible {
+  outline: 2px solid var(--brand);
+  outline-offset: 4px;
+}
+
+.maschi-product-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, .9fr);
+  align-items: center;
+  gap: clamp(2rem, 5vw, 5rem);
+  padding-block: clamp(2rem, 5vw, 4.5rem);
+}
+
+.maschi-product-mark {
+  display: flex;
+  align-items: center;
+  gap: .8rem;
+  margin-bottom: clamp(1.6rem, 3vw, 3rem);
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+.maschi-product-mark img {
+  border-radius: 24%;
+}
+
+.maschi-product-mark small {
+  display: block;
+  margin-top: .2rem;
+  color: var(--muted);
+  font-size: .875rem;
+  font-weight: 400;
+}
+
+.maschi-product h1 {
+  font-size: clamp(2.85rem, 6.4vw, 6.6rem);
+  line-height: .96;
+  letter-spacing: -.075em;
+}
+
+.maschi-product h1 em {
+  display: block;
+  letter-spacing: -.045em;
+}
+
+.maschi-product-intro > p:not(.maschi-product-mark) {
+  max-width: 34ch;
+  margin: 1.45rem 0 1.6rem;
+  color: var(--muted);
+  font-size: clamp(1.05rem, 1.8vw, 1.25rem);
+}
+
+.maschi-product .btn {
+  transition: none;
+}
+
+.maschi-watch-stage {
+  position: relative;
+  display: grid;
+  place-items: center;
+  isolation: isolate;
+  overflow: hidden;
+  margin: 0;
+  border-radius: 1.5rem;
+  padding: clamp(3rem, 7vw, 6rem) 2rem;
+  background: radial-gradient(ellipse at 54% 36%, #345542, #111713 78%);
+  color: #ddeecf;
+}
+
+.maschi-watch {
+  position: relative;
+  width: min(100%, 290px);
+}
+
+.maschi-watch::before {
+  position: absolute;
+  z-index: -1;
+  inset: -42% 14%;
+  border-inline: 1px solid #b6d3c133;
+  background: repeating-linear-gradient(165deg, #293d31 0 2px, #26382d 2px 4px);
+  content: "";
+}
+
+.maschi-watch-case {
+  position: relative;
+  padding: 5%;
+  border: 2px solid #738379;
+  border-radius: 24% / 20%;
+  background: #101511;
+  box-shadow: inset 0 0 0 3px #343d37, 0 14px 36px #0009;
+}
+
+.maschi-watch-case::after {
+  position: absolute;
+  top: 24%;
+  right: -5%;
+  width: 5%;
+  height: 18%;
+  border-radius: 0 4px 4px 0;
+  background: repeating-linear-gradient(#556058 0 2px, #303932 2px 4px);
+  content: "";
+}
+
+.maschi-watch-case img {
+  width: 100%;
+  height: auto;
+  border-radius: 20% / 17%;
+}
+
+.maschi-watch-stage figcaption {
+  position: absolute;
+  right: .75rem;
+  bottom: .6rem;
+  padding: .3rem .6rem;
+  border-radius: 4px;
+  background: #111713;
+  font-size: .875rem;
+}
+
+.maschi-product-section {
+  padding-block: clamp(2.5rem, 7vw, 6rem);
+  border-top: 1px solid var(--line);
+}
+
+.maschi-product-gallery,
+.maschi-product-features {
+  display: grid;
+  gap: clamp(1.2rem, 3vw, 2.5rem);
+  margin-block: 2rem 0;
+}
+
+.maschi-product-gallery {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+}
+
+.maschi-product-gallery figure {
+  margin: 0;
+}
+
+.maschi-product-screen {
+  display: grid;
+  place-items: center;
+  min-height: 19rem;
+  padding: 1.75rem;
+  border-radius: 1rem;
+  background: #ddeecf;
+}
+
+.maschi-product-screen img {
+  width: 13rem;
+  height: auto;
+  border-radius: 1.1rem;
+}
+
+.maschi-product-gallery figcaption {
+  margin-top: 1.15rem;
+}
+
+.maschi-product-gallery p,
+.maschi-product-features dd {
+  max-width: 49ch;
+  margin: .45rem 0 0;
+  color: var(--muted);
+}
+
+.maschi-product-features {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+}
+
+.maschi-product-features > div {
+  padding-top: 1rem;
+  border-top: 1px solid var(--line);
+}
+
+.maschi-product-features dt {
+  font-size: 1.15rem;
+  font-weight: 600;
+}
+
+.maschi-product-release {
+  margin-bottom: clamp(2rem, 6vw, 5rem);
+  border-radius: 1rem;
+  padding: clamp(1.5rem, 6vw, 4rem);
+  background: #111713;
+  color: #f7f5ed;
+}
+
+.maschi-product-release p {
+  margin: 0;
+  color: #b6d3c1;
+}
+
+.maschi-product .maschi-footer nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem 1.25rem;
+}
+
+@media (max-width: 780px) {
+  .maschi-product-hero {
+    grid-template-columns: 1fr;
+  }
+
+  .maschi-product .maschi-header {
+    gap: .35rem;
+  }
+
+  .maschi-watch {
+    width: min(70%, 245px);
+  }
+}
