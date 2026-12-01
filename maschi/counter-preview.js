@@ -45,7 +45,9 @@
   }
 
   if (!reducedMotion.matches && !document.hidden && 'IntersectionObserver' in window && Element.prototype.animate) {
-    const previews = document.querySelectorAll('.maschi-device-hero, .maschi-product-screen .maschi-device');
+    const previews = document.querySelectorAll(
+      '.maschi-device-hero .maschi-device-display, .maschi-product-screen .maschi-device-display'
+    );
     const observer = new IntersectionObserver(entries => {
       for (const entry of entries) {
         if (!entry.isIntersecting) continue;

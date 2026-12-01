@@ -51,27 +51,20 @@ html:has(.maschi-product) {
 
 .maschi-product-hero {
   display: grid;
-  grid-template-columns: minmax(0, .92fr) minmax(0, 1fr);
+  grid-template-columns: minmax(0, 54fr) minmax(0, 46fr);
   min-height: calc(100svh - 74px);
 }
 
 .maschi-hero-copy {
   align-self: center;
   container-type: inline-size;
-  padding: clamp(2.5rem, 6vw, 6rem) clamp(1.25rem, 4vw, 4rem);
+  padding: clamp(2.5rem, 6vw, 6rem) var(--space);
   padding-inline-start: max(var(--space), calc((100vw - 1312px) / 2 + var(--space)));
-}
-
-.maschi-platform {
-  margin-bottom: 1.75rem;
-  color: var(--muted);
-  font-size: .94rem;
-  font-weight: 600;
 }
 
 .maschi-product h1 {
   margin: 0;
-  font-size: clamp(2.375rem, 15.6cqi, 6.85rem);
+  font-size: clamp(2.375rem, 16.2cqi, 8.5rem);
   line-height: .96;
   letter-spacing: -.075em;
   word-spacing: .06em;
@@ -80,10 +73,10 @@ html:has(.maschi-product) {
 }
 
 :lang(en) .maschi-product h1 {
-  font-size: clamp(2.375rem, 13.1cqi, 6.85rem);
+  font-size: clamp(2.375rem, 14.65cqi, 8.5rem);
 }
 
-.maschi-hero-copy > p:not(.maschi-platform) {
+.maschi-hero-copy > p {
   max-width: 39ch;
   margin: 1.55rem 0 1.6rem;
   color: var(--muted);
@@ -107,13 +100,29 @@ html:has(.maschi-product) {
 
 .maschi-main-link {
   padding: .5rem 1rem;
+  gap: .6rem;
   border-radius: .35rem;
   background: var(--brand);
   color: #fff;
+  transition: background-color 160ms ease, transform 160ms ease;
 }
 
 .maschi-main-link:hover {
   background: #193c2a;
+}
+
+.maschi-main-link svg {
+  width: 1em;
+  height: 1em;
+  transition: transform 160ms ease;
+}
+
+.maschi-main-link:is(:hover, :focus-visible) svg {
+  transform: translateX(3px);
+}
+
+.maschi-main-link:active {
+  transform: scale(.97);
 }
 
 .maschi-main-link:focus-visible {
@@ -477,10 +486,6 @@ html:has(.maschi-product) {
 }
 
 @media (max-width: 940px) {
-  .maschi-hero-copy {
-    padding-inline: var(--space);
-  }
-
   .maschi-product-features > div {
     grid-template-columns: 1fr;
   }
@@ -507,11 +512,15 @@ html:has(.maschi-product) {
     padding-block: 1.75rem 2rem;
   }
 
-  .maschi-platform {
-    margin-bottom: .8rem;
+  .maschi-product h1 {
+    font-size: clamp(2.625rem, 18cqi, 5.5rem);
   }
 
-  .maschi-hero-copy > p:not(.maschi-platform) {
+  :lang(en) .maschi-product h1 {
+    font-size: clamp(2.625rem, 15.1cqi, 5.5rem);
+  }
+
+  .maschi-hero-copy > p {
     margin-block: 1rem;
   }
 
@@ -555,5 +564,15 @@ html:has(.maschi-product) {
 @media (prefers-reduced-motion: reduce) {
   html:has(.maschi-product) {
     scroll-behavior: auto;
+  }
+
+  .maschi-main-link,
+  .maschi-main-link svg {
+    transition: none;
+  }
+
+  .maschi-main-link:active,
+  .maschi-main-link:is(:hover, :focus-visible) svg {
+    transform: none;
   }
 }
