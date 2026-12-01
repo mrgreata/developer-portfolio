@@ -98,45 +98,24 @@
 
 .maschi-watch {
   position: relative;
-  isolation: isolate;
   width: 100%;
 }
 
-.maschi-watch::before {
-  position: absolute;
-  z-index: -1;
-  inset: -23% 14%;
-  border-radius: 12% / 5%;
-  background: repeating-linear-gradient(169deg, #293d32 0 2px, #2e4436 2px 4px);
-  box-shadow: inset 1px 0 #b6d3c15c, inset -1px 0 #0b130d, 6px 12px 20px #07120b9c;
-  content: "";
-}
-
-.maschi-watch-case {
-  position: relative;
-  padding: 5%;
-  border: 1px solid #8e9c91;
-  border-radius: 26% / 22%;
-  background: linear-gradient(132deg, #a5b1a8, #46554c 12%, #18201b 38%, #101712 69%, #46524a);
-  box-shadow: inset 0 0 0 2px #11171390, 12px 23px 24px #080f0bc2;
-}
-
-.maschi-watch-case::after {
-  position: absolute;
-  top: 24%;
-  right: -5%;
-  width: 5%;
-  height: 18%;
-  border-radius: 0 4px 4px 0;
-  background: repeating-linear-gradient(#67756b 0 2px, #303932 2px 4px);
-  content: "";
-}
-
-.maschi-watch-case img {
+.maschi-watch-hardware {
   width: 100%;
   height: auto;
-  border-radius: 20% / 16%;
-  box-shadow: 0 0 0 2px #090e0b;
+  filter: drop-shadow(8px 14px 12px #080f0b70);
+}
+
+.maschi-watch-display {
+  position: absolute;
+  /* Match the display opening on the cropped 600 × 1147 device render. */
+  inset: 25.74% auto auto 10.67%;
+  width: 74.72%;
+  height: 46.47%;
+  border-radius: 22% / 17%;
+  background: #000;
+  object-fit: contain;
 }
 
 .maschi-product-dock {
@@ -209,14 +188,8 @@
   padding-bottom: 2rem;
 }
 
-.maschi-product-screen img {
-  width: min(100%, 14rem);
-  height: auto;
-  aspect-ratio: 324 / 394;
-  object-fit: contain;
-  background: #000;
-  border-radius: 15% / 12%;
-  box-shadow: 6px 11px 20px #14261b24;
+.maschi-product-screen .maschi-watch {
+  width: min(100%, 13rem);
 }
 
 .maschi-product-gallery h3 {
@@ -293,8 +266,8 @@
 
   .maschi-watch-stage {
     grid-area: watch;
-    width: clamp(9rem, 32vw, 14rem);
-    margin-block: 1.5rem 1.8rem;
+    width: clamp(9rem, 32vw, 13rem);
+    margin-bottom: .75rem;
   }
 
   .maschi-stage-note,
