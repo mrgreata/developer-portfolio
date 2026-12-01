@@ -156,16 +156,18 @@ html:has(.maschi-product) {
 }
 
 .maschi-device-display {
+  /* Vertical centers follow the original 324 × 394 dual-counter capture. */
+  --clock-y: 8%;
+  --project-y: 21%;
+  --number-y: 48.5%;
+  --plus-y: 68%;
+  --actions-y: 86.3%;
+  --actions-height: 9.6%;
   position: absolute;
   inset: 25.74% auto auto 10.67%;
   width: 74.72%;
   height: 46.47%;
-  display: grid;
-  grid-template-rows: 12% 19% 1fr 10%;
-  gap: 1.1cqi;
-  align-content: center;
   overflow: hidden;
-  padding: 2.8cqi 2.9cqi 2.6cqi;
   border-radius: 22% / 17%;
   background: #000;
   color: #fff;
@@ -175,13 +177,20 @@ html:has(.maschi-product) {
 }
 
 .maschi-screen-clock {
-  padding-inline-end: 2cqi;
+  position: absolute;
+  inset-block-start: var(--clock-y);
+  inset-inline-end: 6%;
+  translate: 0 -50%;
   text-align: right;
   font-size: 5.2cqi;
   font-weight: 600;
 }
 
 .maschi-screen-header {
+  position: absolute;
+  inset-block-start: var(--project-y);
+  inset-inline: 4%;
+  translate: 0 -50%;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -213,21 +222,25 @@ html:has(.maschi-product) {
 }
 
 .maschi-screen-counts {
-  min-height: 0;
+  position: absolute;
+  inset: 0;
   display: grid;
   grid-auto-columns: minmax(0, 1fr);
   grid-auto-flow: column;
-  align-items: end;
-  gap: 1.1cqi;
 }
 
 .maschi-screen-counter {
-  display: grid;
-  justify-items: center;
-  gap: 1.25cqi;
+  position: relative;
+}
+
+.maschi-screen-counter > * {
+  position: absolute;
+  inset-inline-start: 50%;
+  translate: -50% -50%;
 }
 
 .maschi-screen-label {
+  inset-block-start: 40%;
   color: #b2b4b1;
   font-size: 3.9cqi;
   letter-spacing: 0;
@@ -235,12 +248,14 @@ html:has(.maschi-product) {
 }
 
 .maschi-screen-counter strong {
-  font-size: 7.3cqi;
+  inset-block-start: var(--number-y);
+  font-size: 6.9cqi;
   font-weight: 750;
   font-variant-numeric: tabular-nums;
 }
 
 .maschi-screen-plus {
+  inset-block-start: var(--plus-y);
   width: 25cqi;
   aspect-ratio: 1;
   display: grid;
@@ -258,8 +273,18 @@ html:has(.maschi-product) {
   width: 53%;
 }
 
+.maschi-device-single .maschi-device-display {
+  /* The 416 × 496 single-counter capture has no counter label. */
+  --clock-y: 10.3%;
+  --project-y: 22.4%;
+  --number-y: 42%;
+  --plus-y: 66.3%;
+  --actions-y: 89.2%;
+  --actions-height: 7.5%;
+}
+
 .maschi-device-single .maschi-screen-plus {
-  width: 35cqi;
+  width: 32.3cqi;
 }
 
 .maschi-device-single .maschi-screen-counter strong {
@@ -267,10 +292,13 @@ html:has(.maschi-product) {
 }
 
 .maschi-screen-actions {
+  position: absolute;
+  inset-block-start: var(--actions-y);
+  inset-inline: 5%;
+  height: var(--actions-height);
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 2cqi;
-  padding-inline: 1cqi;
 }
 
 .maschi-screen-actions span {
