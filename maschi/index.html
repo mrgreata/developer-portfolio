@@ -6,7 +6,7 @@
   <meta name="referrer" content="no-referrer">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Maschi – Reihenzähler für Apple Watch</title>
-  <meta name="description" content="Zähle Reihen, Runden und Mustersätze beim Stricken oder Häkeln direkt auf deiner Apple Watch.">
+  <meta name="description" content="Reihen, Runden und Mustersätze zählen beim Stricken und Häkeln. Maschi hält deinen Stand direkt auf der Apple Watch fest.">
   <link rel="canonical" href="https://marlongreta.at/maschi/">
   <link rel="alternate" hreflang="de-AT" href="https://marlongreta.at/maschi/">
   <link rel="alternate" hreflang="en" href="https://marlongreta.at/en/maschi/">
@@ -15,25 +15,25 @@
   <meta property="og:site_name" content="greater labs">
   <meta property="og:locale" content="de_AT">
   <meta property="og:title" content="Maschi – Reihenzähler für Apple Watch">
-  <meta property="og:description" content="Zähle Reihen, Runden und Mustersätze beim Stricken oder Häkeln direkt auf deiner Apple Watch.">
+  <meta property="og:description" content="Reihen, Runden und Mustersätze zählen beim Stricken und Häkeln. Maschi hält deinen Stand direkt auf der Apple Watch fest.">
   <meta property="og:url" content="https://marlongreta.at/maschi/">
   <meta property="og:image" content="https://marlongreta.at/maschi/media/counter-dual.png">
-  <meta property="og:image:alt" content="Maschi-Ansicht mit separaten Zählern für Reihen und Wiederholungen">
+  <meta property="og:image:alt" content="Maschi-Ansicht mit zwei Zählern">
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="Maschi – Reihenzähler für Apple Watch">
-  <meta name="twitter:description" content="Zähle Reihen, Runden und Mustersätze beim Stricken oder Häkeln direkt auf deiner Apple Watch.">
+  <meta name="twitter:description" content="Reihen, Runden und Mustersätze zählen beim Stricken und Häkeln. Maschi hält deinen Stand direkt auf der Apple Watch fest.">
   <meta name="twitter:image" content="https://marlongreta.at/maschi/media/counter-dual.png">
   <link rel="icon" href="media/app-icon.webp" type="image/webp">
   <link rel="preload" href="../fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="../style.css">
-  <link rel="stylesheet" href="product.css?v=berry">
-  <script src="counter-preview.js" defer></script>
+  <link rel="stylesheet" href="product.css?v=stitch">
+  <script src="counter-preview.js?v=stitch" defer></script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Maschi – Reihenzähler für Apple Watch","url":"https://marlongreta.at/maschi/","inLanguage":"de-AT","about":{"@type":"SoftwareApplication","name":"Maschi","operatingSystem":"watchOS","applicationCategory":"UtilitiesApplication","image":"https://marlongreta.at/maschi/media/counter-dual.png"}}</script>
 </head>
 <body class="maschi-page maschi-product">
   <a class="skip-link" href="#main-content">Zum Inhalt springen</a>
   <header class="container maschi-header">
-    <a class="wordmark" href="./" aria-current="page">Maschi<span aria-hidden="true">.</span></a>
+    <a class="wordmark" href="./" aria-current="page"><img src="media/app-icon.webp" width="34" height="34" alt=""> Maschi</a>
     <nav aria-label="Maschi-Navigation">
       <a href="#screenshots">Einblick</a>
       <a href="#features">Funktionen</a>
@@ -43,66 +43,125 @@
   </header>
   <main id="main-content">
     <section class="maschi-product-hero" aria-labelledby="product-title">
-      <div class="maschi-product-stage">
-        <p class="maschi-product-mark"><img src="media/app-icon.webp" width="40" height="40" alt=""> Für Apple Watch</p>
-        <h1 id="product-title"><span>Du strickst.</span> <span>Maschi zählt.</span></h1>
-        <figure class="maschi-watch-stage">
-          <div class="maschi-watch">
-            <img class="maschi-watch-hardware" src="media/watch-graphite.webp" width="600" height="1147" alt="">
-            <img class="maschi-watch-display" src="media/counter-dual.png" width="324" height="394" fetchpriority="high" alt="Maschi-Ansicht mit separaten Zählern für Reihen und Wiederholungen">
-            <span class="maschi-count-preview" data-count="53" aria-hidden="true" hidden></span>
+      <div class="maschi-hero-copy">
+        <p class="maschi-platform">Für Apple Watch</p>
+        <h1 id="product-title">Du strickst.<br>Maschi zählt.</h1>
+        <p>Zähle Reihen, Runden und Mustersätze direkt am Handgelenk. Wenn du das Strickzeug weglegst, merkt sich Maschi, wo du aufgehört hast.</p>
+        <div class="maschi-hero-links">
+          <a class="maschi-main-link" href="#screenshots">App ansehen</a>
+          <a class="maschi-status-link" href="#availability">Demnächst im App Store</a>
+        </div>
+      </div>
+      <figure class="maschi-hero-visual">
+        <img class="maschi-hero-material" src="media/stitch-studio.webp"
+             srcset="media/stitch-studio-540.webp 540w, media/stitch-studio.webp 1080w"
+             sizes="(max-width: 710px) 100vw, 52vw" width="1080" height="1350" alt="" fetchpriority="high">
+          <div class="maschi-device maschi-device-hero">
+            <img class="maschi-device-hardware" src="media/watch-graphite.webp" width="600" height="1147" alt="" fetchpriority="high">
+            <div class="maschi-device-display" role="img" aria-label="Produktdarstellung: Pullover, 48 Reihen, 6 Wiederholungen">
+              <div class="maschi-screen-clock" aria-hidden="true">11:34</div>
+              <div class="maschi-screen-header" aria-hidden="true"><span>Pullover</span><span class="maschi-screen-projects"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 8 9-5 9 5-9 5-9-5Zm0 4 9 5 9-5M3 16l9 5 9-5"/></svg></span></div>
+              <div class="maschi-screen-counts" aria-hidden="true">
+                <div class="maschi-screen-counter">
+                  <span class="maschi-screen-label">Reihen</span>
+                  <strong data-count="48">48</strong>
+                  <span class="maschi-screen-plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
+                </div>
+                <div class="maschi-screen-counter">
+                  <span class="maschi-screen-label">Wiederholungen</span>
+                  <strong>6</strong>
+                  <span class="maschi-screen-plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
+                </div>
+              </div>
+              <div class="maschi-screen-actions" aria-hidden="true"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6-5 5 5 5m-5-5h11a4 4 0 0 1 0 8"/></svg></span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4a8 8 0 1 0 8 8M12 2v5m4-4 3 3"/></svg></span></div>
+            </div>
           </div>
-        </figure>
-        <p class="maschi-stage-note">Zwei unabhängige Zähler</p>
-        <p class="maschi-stage-storage">Lokal auf der Apple Watch gespeichert</p>
-      </div>
-      <div class="maschi-product-dock">
-        <p>Reihen- und Rundenzähler fürs Stricken und Häkeln.</p>
-        <a class="maschi-product-availability" href="#availability" lang="en">Coming soon</a>
-      </div>
+      </figure>
+    </section>
+    <section class="container maschi-editorial maschi-why" aria-labelledby="why-title">
+      <h2 id="why-title">Wo war ich gerade?</h2>
+      <p>Nach einer Pause ist die letzte Reihe schnell vergessen. Tippe am Ende einer Reihe oder Runde auf Plus. Beim nächsten Mal siehst du auf der Uhr, wo du weitermachst.</p>
     </section>
     <section class="container maschi-product-section" id="screenshots" aria-labelledby="screenshots-title">
-      <h2 id="screenshots-title">So zählt Maschi.</h2>
-      <p class="maschi-gallery-note">Originale watchOS-Screenshots in einer generierten Gerätedarstellung.</p>
+      <header class="maschi-section-heading">
+        <h2 id="screenshots-title">So zählt Maschi.</h2>
+        <p>Die Zähleransichten sind nach der App gestaltet und zeigen Beispielprojekte.</p>
+      </header>
       <div class="maschi-product-gallery">
-        <!-- Add a third figure here when a verified project overview capture is available. -->
         <figure>
-          <figcaption><h3>Ein Tipp pro Reihe</h3><p>Tippe auf Plus, sobald du eine Reihe oder Runde fertig hast. Mit Rückgängig korrigierst du einen versehentlichen Tipp.</p></figcaption>
+          <figcaption><h3>Ein Tipp nach jeder Reihe</h3><p>Zähle Reihen oder Runden mit der großen Plus-Taste. Einen versehentlichen Tipp nimmst du mit Rückgängig zurück.</p></figcaption>
           <div class="maschi-product-screen">
-            <div class="maschi-watch maschi-watch-single">
-              <img class="maschi-watch-hardware" src="media/watch-graphite.webp" width="600" height="1147" alt="" loading="lazy" decoding="async">
-              <img class="maschi-watch-display" src="media/counter-single.png" width="416" height="496" alt="Maschi-Ansicht mit einem Zähler auf sechs und einer großen Plus-Taste" loading="lazy" decoding="async">
-              <span class="maschi-count-preview" data-count="6" aria-hidden="true" hidden></span>
+          <div class="maschi-device maschi-device-single">
+            <img class="maschi-device-hardware" src="media/watch-graphite.webp" width="600" height="1147" alt="" loading="lazy" decoding="async">
+            <div class="maschi-device-display" role="img" aria-label="Produktdarstellung: Wollsocken, 6 Reihen">
+              <div class="maschi-screen-clock" aria-hidden="true">11:34</div>
+              <div class="maschi-screen-header" aria-hidden="true"><span>Wollsocken</span><span class="maschi-screen-projects"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 8 9-5 9 5-9 5-9-5Zm0 4 9 5 9-5M3 16l9 5 9-5"/></svg></span></div>
+              <div class="maschi-screen-counts" aria-hidden="true">
+                <div class="maschi-screen-counter">
+                  <strong data-count="6">6</strong>
+                  <span class="maschi-screen-plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
+                </div>
+              </div>
+              <div class="maschi-screen-actions" aria-hidden="true"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6-5 5 5 5m-5-5h11a4 4 0 0 1 0 8"/></svg></span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4a8 8 0 1 0 8 8M12 2v5m4-4 3 3"/></svg></span></div>
             </div>
+          </div>
           </div>
         </figure>
         <figure>
-          <figcaption><h3>Reihen und Mustersätze getrennt zählen</h3><p>Schalte einen zweiten Zähler ein, wenn du neben deinen Reihen auch Mustersätze oder Abschnitte zählen möchtest.</p></figcaption>
+          <figcaption><h3>Reihen und Mustersätze im Blick</h3><p>Der zweite Zähler läuft unabhängig vom ersten. So bleibt die Gesamtzahl erhalten, während du Mustersätze oder Abschnitte zählst.</p></figcaption>
           <div class="maschi-product-screen">
-            <div class="maschi-watch">
-              <img class="maschi-watch-hardware" src="media/watch-graphite.webp" width="600" height="1147" alt="" loading="lazy" decoding="async">
-              <img class="maschi-watch-display" src="media/counter-dual.png" width="324" height="394" alt="Maschi-Ansicht mit separaten Zählern für Reihen und Wiederholungen" loading="lazy" decoding="async">
-              <span class="maschi-count-preview" data-count="53" aria-hidden="true" hidden></span>
+          <div class="maschi-device">
+            <img class="maschi-device-hardware" src="media/watch-graphite.webp" width="600" height="1147" alt="" loading="lazy" decoding="async">
+            <div class="maschi-device-display" role="img" aria-label="Produktdarstellung: Pullover, 48 Reihen, 6 Wiederholungen">
+              <div class="maschi-screen-clock" aria-hidden="true">11:34</div>
+              <div class="maschi-screen-header" aria-hidden="true"><span>Pullover</span><span class="maschi-screen-projects"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 8 9-5 9 5-9 5-9-5Zm0 4 9 5 9-5M3 16l9 5 9-5"/></svg></span></div>
+              <div class="maschi-screen-counts" aria-hidden="true">
+                <div class="maschi-screen-counter">
+                  <span class="maschi-screen-label">Reihen</span>
+                  <strong data-count="48">48</strong>
+                  <span class="maschi-screen-plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
+                </div>
+                <div class="maschi-screen-counter">
+                  <span class="maschi-screen-label">Wiederholungen</span>
+                  <strong>6</strong>
+                  <span class="maschi-screen-plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
+                </div>
+              </div>
+              <div class="maschi-screen-actions" aria-hidden="true"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6-5 5 5 5m-5-5h11a4 4 0 0 1 0 8"/></svg></span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4a8 8 0 1 0 8 8M12 2v5m4-4 3 3"/></svg></span></div>
             </div>
+          </div>
           </div>
         </figure>
       </div>
     </section>
-    <section class="container maschi-product-section maschi-feature-section" id="features" aria-labelledby="features-title">
-      <h2 id="features-title">Funktionen</h2>
+    <section class="container maschi-editorial maschi-feature-section" id="features" aria-labelledby="features-title">
+      <h2 id="features-title">Was dir beim Zählen hilft</h2>
       <dl class="maschi-product-features">
-        <div><dt>Projektverwaltung</dt><dd>Wechsle zwischen deinen Projekten und arbeite am gespeicherten Zählerstand weiter.</dd></div>
-        <div><dt>Reihenziele</dt><dd>Setze ein Ziel und sieh beim Zählen, wie viele Reihen noch fehlen.</dd></div>
-        <div><dt>Haptisches Feedback</dt><dd>Spüre auf Wunsch einen kurzen Impuls beim Zählen oder wenn du dein Ziel erreichst.</dd></div>
-        <div><dt>Digital Crown</dt><dd>Aktiviere die Crown-Bedienung, um den Hauptzähler durch Drehen zu erhöhen oder zu verringern.</dd></div>
-        <div><dt>Zifferblatt-Komplikationen</dt><dd>Rufe Maschi vom Zifferblatt aus auf und sieh je nach Komplikation deinen aktuellen Stand.</dd></div>
-        <div><dt>Lokal gespeichert</dt><dd>Maschi speichert deine Projekte und Zählerstände direkt auf der Apple Watch.</dd></div>
+        <div><dt>Projektverwaltung</dt><dd>Wechsle zwischen Projekten und mach bei deinem gespeicherten Stand weiter.</dd></div>
+        <div><dt>Reihenziele</dt><dd>Lege ein Ziel fest und sieh, wie weit du schon bist.</dd></div>
+        <div><dt>Haptisches Feedback</dt><dd>Ein kurzer Impuls bestätigt auf Wunsch den Tipp oder meldet ein erreichtes Ziel.</dd></div>
+        <div><dt>Digital Crown</dt><dd>Wenn du die Option aktivierst, kannst du den Hauptzähler durch Drehen erhöhen oder verringern.</dd></div>
+        <div><dt>Zifferblatt-Komplikation</dt><dd>Öffne Maschi vom Zifferblatt aus. Je nach Layout siehst du dort auch den Stand.</dd></div>
       </dl>
+    </section>
+    <section class="maschi-use-cases" aria-labelledby="projects-title">
+      <div class="container maschi-product-section">
+        <h2 id="projects-title">Vom Bündchen bis zur letzten Reihe</h2>
+        <dl class="maschi-project-examples">
+          <div><dt>Socken</dt><dd>Runden am Schaft zählen und nach der Ferse wieder ansetzen.</dd></div>
+          <div><dt>Zopfpullover</dt><dd>Die Reihen am Ärmel zählen und die Zopfwiederholungen separat festhalten.</dd></div>
+          <div><dt>Häkeldecke</dt><dd>Runden am einzelnen Quadrat zählen und fertige Quadrate mit dem zweiten Zähler festhalten.</dd></div>
+        </dl>
+      </div>
+    </section>
+    <section class="container maschi-editorial maschi-focus" aria-labelledby="focus-title">
+      <h2 id="focus-title">Das Handy kann liegen bleiben.</h2>
+      <p>Maschi läuft direkt auf deiner Apple Watch. Projekte und Zählerstände werden auf der Uhr gespeichert. Zum Zählen brauchst du weder ein Konto noch eine Internetverbindung.</p>
     </section>
     <section class="maschi-product-release" id="availability" aria-labelledby="availability-title">
       <div class="container">
-        <h2 id="availability-title" lang="en">Coming soon</h2>
-        <p>Maschi für Apple Watch ist noch nicht im App Store verfügbar.</p>
+        <h2 id="availability-title">Demnächst im App Store</h2>
+        <p>Maschi für Apple Watch ist noch nicht zum Download verfügbar.</p>
       </div>
     </section>
   </main>

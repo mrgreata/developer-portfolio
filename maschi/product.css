@@ -1,11 +1,15 @@
+html:has(.maschi-product) {
+  scroll-padding-top: 1.5rem;
+}
+
 .maschi-product {
-  --bg: #f7f4f3;
-  --text: #2f222c;
-  --muted: #62515e;
-  --line: #dfd4da;
-  --brand: #723b58;
-  --berry: #422638;
-  --blush: #efe3e9;
+  --bg: #f7f5ef;
+  --text: #19271e;
+  --muted: #435448;
+  --line: #c9d2c4;
+  --brand: #244e38;
+  --sage: #dce5d8;
+  --ink: #223b2d;
   overflow-wrap: anywhere;
 }
 
@@ -18,6 +22,17 @@
   min-height: 74px;
 }
 
+.maschi-product .wordmark {
+  display: inline-flex;
+  align-items: center;
+  gap: .55rem;
+  min-height: 44px;
+}
+
+.maschi-product .wordmark img {
+  border-radius: .45rem;
+}
+
 .maschi-product .maschi-language {
   padding-inline: 0;
   border: 0;
@@ -26,177 +41,288 @@
 }
 
 .maschi-product-hero {
-  padding-bottom: clamp(2.75rem, 6vw, 5rem);
-}
-
-.maschi-product-stage {
-  position: relative;
-  isolation: isolate;
   display: grid;
-  place-items: center;
-  min-height: clamp(29rem, 48vw, 40rem);
-  background: var(--berry);
-  color: #fff3f7;
+  grid-template-columns: minmax(0, .92fr) minmax(0, 1fr);
+  min-height: calc(100svh - 74px);
 }
 
-.maschi-product-mark,
-.maschi-stage-note,
-.maschi-stage-storage {
-  position: absolute;
-  margin: 0;
-  color: #f2dce7;
-  font-size: .875rem;
-  font-weight: 500;
+.maschi-hero-copy {
+  align-self: center;
+  container-type: inline-size;
+  padding: clamp(2.5rem, 6vw, 6rem) clamp(1.25rem, 4vw, 4rem);
+  padding-inline-start: max(var(--space), calc((100vw - 1312px) / 2 + var(--space)));
 }
 
-.maschi-product-mark {
-  inset-block-start: 1.5rem;
-  inset-inline-start: var(--space);
-  display: flex;
-  align-items: center;
-  gap: .75rem;
-}
-
-.maschi-product-mark img {
-  border-radius: 22%;
-}
-
-.maschi-stage-note {
-  inset-inline-start: var(--space);
-  inset-block-end: 3.2rem;
-}
-
-.maschi-stage-storage {
-  inset-inline-end: var(--space);
-  inset-block-end: 3.2rem;
+.maschi-platform {
+  margin-bottom: 1.75rem;
+  color: var(--muted);
+  font-size: .94rem;
+  font-weight: 600;
 }
 
 .maschi-product h1 {
-  position: absolute;
-  inset-inline: max(var(--space), calc((100% - 1320px) / 2));
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 1rem;
   margin: 0;
-  font-size: clamp(3rem, 5.45vw, 5.6rem);
-  font-weight: 700;
-  letter-spacing: -.065em;
-  word-spacing: .065em;
+  font-size: clamp(2.375rem, 15.6cqi, 6.85rem);
   line-height: .96;
+  letter-spacing: -.075em;
+  word-spacing: .06em;
+  font-weight: 700;
+  text-wrap: initial;
 }
 
-.maschi-product h1 span {
-  white-space: nowrap;
+.maschi-hero-copy > p:not(.maschi-platform) {
+  max-width: 39ch;
+  margin: 1.55rem 0 1.6rem;
+  color: var(--muted);
+  font-size: clamp(1.0625rem, 1.5vw, 1.24rem);
 }
 
-.maschi-watch-stage {
+.maschi-hero-links {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: .35rem 1.25rem;
+}
+
+.maschi-main-link,
+.maschi-status-link {
+  min-height: 46px;
+  display: inline-flex;
+  align-items: center;
+  font-weight: 600;
+}
+
+.maschi-main-link {
+  padding: .5rem 1rem;
+  border-radius: .35rem;
+  background: var(--brand);
+  color: #fff;
+}
+
+.maschi-main-link:hover {
+  background: #193c2a;
+}
+
+.maschi-main-link:focus-visible {
+  outline-color: var(--brand);
+}
+
+.maschi-status-link {
+  color: var(--brand);
+  text-decoration: underline;
+  text-underline-offset: .25em;
+}
+
+.maschi-hero-visual {
   position: relative;
+  isolation: isolate;
+  overflow: hidden;
   display: grid;
   place-items: center;
-  width: min(21vw, 284px);
+  min-width: 0;
   margin: 0;
+  padding: clamp(1.8rem, 4vw, 4rem) 1rem;
+  background: var(--sage);
 }
 
-.maschi-watch {
-  position: relative;
+.maschi-hero-material {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
   width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.maschi-device {
+  position: relative;
+  width: min(100%, 14.5rem);
   container-type: inline-size;
 }
 
-.maschi-watch-hardware {
-  width: 100%;
-  height: auto;
-  filter: grayscale(1) sepia(.65) saturate(1.7) hue-rotate(291deg) drop-shadow(9px 14px 12px #230d1b73);
+.maschi-device-hero {
+  width: min(100%, clamp(15rem, 23vw, 21.5rem), 42svh);
+  transform: rotate(-8deg);
 }
 
-.maschi-watch-display {
+.maschi-device-hardware {
+  width: 100%;
+  height: auto;
+  filter: grayscale(1) sepia(.32) saturate(.8) hue-rotate(70deg) brightness(1.18) drop-shadow(12px 19px 14px #25342866);
+}
+
+.maschi-device-single .maschi-device-hardware {
+  filter: grayscale(1) sepia(.45) saturate(.8) brightness(1.28) drop-shadow(9px 13px 10px #312c2340);
+}
+
+.maschi-device-display {
   position: absolute;
-  /* Match the display opening on the cropped 600 × 1147 device render. */
   inset: 25.74% auto auto 10.67%;
   width: 74.72%;
   height: 46.47%;
+  display: grid;
+  grid-template-rows: 12% 19% 1fr 10%;
+  gap: 1.1cqi;
+  align-content: center;
+  overflow: hidden;
+  padding: 2.8cqi 2.9cqi 2.6cqi;
   border-radius: 22% / 17%;
   background: #000;
-  object-fit: contain;
-}
-
-/* The patch only covers the original main count during playback. */
-.maschi-count-preview {
-  position: absolute;
-  inset: 46.5% auto auto 22.75%;
-  width: 13.5%;
-  height: 3.65%;
-  background: #000;
   color: #fff;
-  font: 700 7cqi/1 system-ui, sans-serif;
-  font-variant-numeric: tabular-nums;
-  pointer-events: none;
+  font-family: system-ui, sans-serif;
+  letter-spacing: -.025em;
+  line-height: 1;
 }
 
-.maschi-count-preview:not([hidden]) {
-  display: grid;
-  place-items: center;
+.maschi-screen-clock {
+  padding-inline-end: 2cqi;
+  text-align: right;
+  font-size: 5.2cqi;
+  font-weight: 600;
 }
 
-.maschi-watch-single .maschi-count-preview {
-  inset-block-start: 43.4%;
-  inset-inline-start: 41.3%;
-  height: 3.8%;
-  font-size: 8.3cqi;
-}
-
-.maschi-product-dock {
-  position: relative;
+.maschi-screen-header {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: .25rem 1.75rem;
-  width: fit-content;
-  max-width: calc(100% - 1.25rem);
-  margin: -1.6rem auto 0;
-  padding: .3rem 1.25rem;
-  border: 1px solid #fff9fc;
-  border-radius: .65rem;
-  background: #f7edf2ef;
-  box-shadow: 0 5px 16px #42263822;
-  backdrop-filter: blur(12px);
+  gap: 1cqi;
+  min-width: 0;
+  font-size: 5.15cqi;
+  font-weight: 650;
 }
 
-.maschi-product-dock p {
-  margin: 0;
-}
-
-.maschi-product-availability {
-  display: inline-flex;
-  align-items: center;
-  min-height: 44px;
-  color: var(--brand);
-  font-weight: 700;
-  text-decoration: underline;
-  text-underline-offset: .24em;
+.maschi-screen-header > span:first-child {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
   white-space: nowrap;
 }
 
-.maschi-product-section {
-  padding-block: clamp(2.5rem, 6vw, 5rem);
+.maschi-screen-projects {
+  flex: 0 0 10.5cqi;
+  width: 10.5cqi;
+  aspect-ratio: 1;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #222523;
 }
 
-.maschi-product h2 {
+.maschi-screen-projects svg {
+  width: 62%;
+}
+
+.maschi-screen-counts {
+  min-height: 0;
+  display: grid;
+  grid-auto-columns: minmax(0, 1fr);
+  grid-auto-flow: column;
+  align-items: end;
+  gap: 1.1cqi;
+}
+
+.maschi-screen-counter {
+  display: grid;
+  justify-items: center;
+  gap: 1.25cqi;
+}
+
+.maschi-screen-label {
+  color: #b2b4b1;
+  font-size: 3.9cqi;
+  letter-spacing: 0;
+  white-space: nowrap;
+}
+
+.maschi-screen-counter strong {
+  font-size: 7.3cqi;
+  font-weight: 750;
+  font-variant-numeric: tabular-nums;
+}
+
+.maschi-screen-plus {
+  width: 25cqi;
+  aspect-ratio: 1;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #ddeecf;
+  color: #254a38;
+}
+
+.maschi-screen-counter + .maschi-screen-counter .maschi-screen-plus {
+  background: #b6d3c1;
+}
+
+.maschi-screen-plus svg {
+  width: 53%;
+}
+
+.maschi-device-single .maschi-screen-plus {
+  width: 35cqi;
+}
+
+.maschi-device-single .maschi-screen-counter strong {
+  font-size: 9.5cqi;
+}
+
+.maschi-screen-actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2cqi;
+  padding-inline: 1cqi;
+}
+
+.maschi-screen-actions span {
+  display: grid;
+  place-items: center;
+  border-radius: 2.2cqi;
+  background: #222523;
+}
+
+.maschi-screen-actions svg {
+  width: 4.65cqi;
+  height: 4.2cqi;
+}
+
+.maschi-product-section,
+.maschi-editorial {
+  padding-block: clamp(3rem, 7vw, 6.5rem);
+}
+
+.maschi-product h2,
+.maschi-product h3 {
   font-weight: 700;
+  letter-spacing: -.045em;
 }
 
-.maschi-gallery-note,
-.maschi-product-gallery p,
-.maschi-product-features dd {
+.maschi-editorial {
+  display: grid;
+  grid-template-columns: minmax(0, .92fr) minmax(0, 1fr);
+  align-items: start;
+  gap: .8rem clamp(2rem, 6vw, 6rem);
+}
+
+.maschi-editorial > p,
+.maschi-section-heading p {
+  max-width: 49ch;
+  margin: 0;
   color: var(--muted);
+  font-size: clamp(1.0625rem, 1.7vw, 1.25rem);
+}
+
+.maschi-why {
+  padding-bottom: clamp(2rem, 5vw, 4rem);
+}
+
+.maschi-section-heading {
+  margin-bottom: 2rem;
 }
 
 .maschi-product-gallery {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr));
-  margin-top: 2rem;
-  background: var(--blush);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  background: #ebe6da;
 }
 
 .maschi-product-gallery figure {
@@ -204,13 +330,13 @@
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  gap: clamp(1.75rem, 4vw, 3.5rem);
+  gap: clamp(1.25rem, 3vw, 2.75rem);
   margin: 0;
   padding: clamp(1.5rem, 4vw, 3.25rem);
 }
 
 .maschi-product-gallery figure + figure {
-  background: #e9d8e2;
+  background: var(--sage);
 }
 
 .maschi-product-screen {
@@ -218,46 +344,37 @@
   place-items: center;
 }
 
-.maschi-watch-single .maschi-watch-hardware {
-  filter: grayscale(1) sepia(.35) saturate(1.5) hue-rotate(320deg) brightness(1.25) drop-shadow(9px 14px 12px #230d1b55);
-}
-
-.maschi-product-screen .maschi-watch {
-  width: min(100%, 13rem);
-}
-
 .maschi-product-gallery h3 {
-  font-weight: 700;
   font-size: clamp(1.55rem, 2.7vw, 2.55rem);
-  letter-spacing: -.04em;
-}
-
-.maschi-feature-section {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
-  align-items: start;
-  gap: 1.5rem clamp(2rem, 6vw, 6rem);
 }
 
 .maschi-product-gallery p,
-.maschi-product-features dd {
+.maschi-product-features dd,
+.maschi-project-examples dd {
   max-width: 49ch;
   margin: .45rem 0 0;
+  color: var(--muted);
 }
 
-.maschi-product-features {
+.maschi-feature-section {
+  border-top: 1px solid var(--line);
+}
+
+.maschi-product-features,
+.maschi-project-examples {
   margin: 0;
 }
 
 .maschi-product-features > div {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
-  gap: .4rem 1.5rem;
-  padding-block: 1rem;
+  grid-template-columns: minmax(0, .9fr) minmax(0, 1.6fr);
+  gap: .35rem 1.25rem;
+  padding-block: .9rem;
   border-top: 1px solid var(--line);
 }
 
-.maschi-product-features dt {
+.maschi-product-features dt,
+.maschi-project-examples dt {
   font-weight: 700;
 }
 
@@ -265,15 +382,34 @@
   margin: 0;
 }
 
+.maschi-use-cases {
+  background: #e7ebe1;
+}
+
+.maschi-project-examples {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.35rem clamp(1.5rem, 4vw, 3.5rem);
+}
+
+.maschi-project-examples > div {
+  padding-top: 1rem;
+  border-top: 1px solid #b4c1b2;
+}
+
+.maschi-project-examples dt {
+  font-size: 1.2rem;
+}
+
 .maschi-product-release {
-  padding-block: clamp(2.5rem, 7vw, 6rem);
-  background: var(--berry);
-  color: #fff3f7;
+  padding-block: clamp(2.75rem, 7vw, 6rem);
+  background: var(--ink);
+  color: #f7f5ef;
 }
 
 .maschi-product-release p {
   margin: 0;
-  color: #f2dce7;
+  color: #e1eadc;
 }
 
 .maschi-product .maschi-footer nav {
@@ -282,72 +418,79 @@
   gap: .5rem 1.25rem;
 }
 
-@media (max-width: 1050px) {
-  .maschi-product-stage {
-    grid-template-areas: "mark" "title" "watch";
-    grid-template-rows: auto auto 1fr;
-    align-content: start;
-    gap: 1.5rem;
-    padding: 1.25rem 1rem 3.7rem;
-    min-height: 0;
+@media (max-width: 940px) {
+  .maschi-hero-copy {
+    padding-inline: var(--space);
   }
 
-  .maschi-product-mark {
-    position: static;
-    justify-self: start;
-    grid-area: mark;
-  }
-
-  .maschi-product h1 {
-    position: static;
-    grid-area: title;
-    display: block;
-    text-align: center;
-    font-size: clamp(2.25rem, 6.6vw, 4.65rem);
-  }
-
-  .maschi-watch-stage {
-    grid-area: watch;
-    width: clamp(10.5rem, 32vw, 14rem);
-    margin-bottom: .75rem;
-  }
-
-  .maschi-stage-note,
-  .maschi-stage-storage {
-    position: static;
-    justify-self: center;
-    text-align: center;
-    margin-top: -.85rem;
+  .maschi-product-features > div {
+    grid-template-columns: 1fr;
   }
 }
 
 @media (max-width: 710px) {
   .maschi-product .maschi-header {
-    gap: .35rem;
+    gap: .2rem;
   }
 
-  .maschi-product h1 span {
-    display: block;
-    white-space: normal;
-  }
-
-  .maschi-product-gallery {
+  .maschi-product-hero,
+  .maschi-editorial,
+  .maschi-product-gallery,
+  .maschi-project-examples {
     grid-template-columns: 1fr;
   }
 
-  .maschi-product-gallery figure + figure {
-    border-top: 1px solid var(--line);
+  .maschi-product-hero {
+    grid-template-rows: auto minmax(0, 1fr);
+    min-height: calc(100svh - 120px);
   }
 
-  .maschi-feature-section,
-  .maschi-product-features > div {
-    grid-template-columns: 1fr;
+  .maschi-hero-copy {
+    padding-block: 1.75rem 2rem;
   }
 
-  .maschi-product-dock {
-    flex-wrap: wrap;
-    justify-content: center;
-    text-align: center;
+  .maschi-platform {
+    margin-bottom: .8rem;
+  }
+
+  .maschi-hero-copy > p:not(.maschi-platform) {
+    margin-block: 1rem;
+  }
+
+  .maschi-hero-visual {
+    padding-block: 1.35rem;
+  }
+
+  .maschi-device-hero {
+    width: clamp(9.25rem, 44vw, 13rem);
+  }
+
+  .maschi-product-gallery figure {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .maschi-product-gallery .maschi-device {
+    width: min(100%, 12rem);
+  }
+}
+
+@media (max-width: 400px) {
+  .maschi-product .maschi-header nav {
+    gap: 0 .75rem;
+  }
+
+  .maschi-hero-copy {
+    padding-block: 1.4rem 1.55rem;
+  }
+
+  .maschi-hero-links {
+    gap: .15rem 1rem;
+    font-size: .94rem;
+  }
+
+  .maschi-device-hero {
+    width: clamp(8.5rem, 39vw, 11rem);
   }
 }
 
