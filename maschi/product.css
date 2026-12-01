@@ -1,3 +1,11 @@
+@font-face {
+  font-family: Manrope;
+  src: url('../fonts/manrope-variable.woff2') format('woff2');
+  font-weight: 200 800;
+  font-style: normal;
+  font-display: swap;
+}
+
 html:has(.maschi-product) {
   scroll-padding-top: 1.5rem;
 }
@@ -10,6 +18,7 @@ html:has(.maschi-product) {
   --brand: #244e38;
   --sage: #dce5d8;
   --ink: #223b2d;
+  font-family: Manrope, 'Instrument Sans', Arial, sans-serif;
   overflow-wrap: anywhere;
 }
 
@@ -68,6 +77,10 @@ html:has(.maschi-product) {
   word-spacing: .06em;
   font-weight: 700;
   text-wrap: initial;
+}
+
+:lang(en) .maschi-product h1 {
+  font-size: clamp(2.375rem, 13.1cqi, 6.85rem);
 }
 
 .maschi-hero-copy > p:not(.maschi-platform) {
