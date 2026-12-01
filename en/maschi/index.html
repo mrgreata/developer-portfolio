@@ -2,6 +2,8 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Maschi – Row counter for Apple Watch</title>
   <meta name="description" content="Count rows, rounds and pattern repeats as you knit or crochet, right on your Apple Watch.">
@@ -22,8 +24,9 @@
   <meta name="twitter:description" content="Count rows, rounds and pattern repeats as you knit or crochet, right on your Apple Watch.">
   <meta name="twitter:image" content="https://marlongreta.at/maschi/media/counter-dual.png">
   <link rel="icon" href="../../maschi/media/app-icon.webp" type="image/webp">
+  <link rel="preload" href="../../fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="../../style.css">
-  <link rel="stylesheet" href="../../maschi/product.css">
+  <link rel="stylesheet" href="../../maschi/product.css?v=studio">
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Maschi – Row counter for Apple Watch","url":"https://marlongreta.at/en/maschi/","inLanguage":"en","about":{"@type":"SoftwareApplication","name":"Maschi","operatingSystem":"watchOS","applicationCategory":"UtilitiesApplication","image":"https://marlongreta.at/maschi/media/counter-dual.png"}}</script>
 </head>
 <body class="maschi-page maschi-product">
@@ -39,21 +42,21 @@
   </header>
   <main class="container maschi-product-main" id="main-content">
     <section class="maschi-product-hero" aria-labelledby="product-title">
-      <div class="maschi-product-intro">
-        <p class="maschi-product-mark"><img src="../../maschi/media/app-icon.webp" width="64" height="64" alt=""> <span>Maschi <small>For Apple Watch</small></span></p>
-        <h1 id="product-title">You stitch. <em>Maschi counts.</em></h1>
-        <p>Count rows, rounds and pattern repeats as you knit or crochet, right on your Apple Watch.</p>
+      <div class="maschi-product-stage">
+        <p class="maschi-product-mark"><img src="../../maschi/media/app-icon.webp" width="40" height="40" alt=""> For Apple Watch</p>
+        <h1 id="product-title"><span>You stitch.</span> <span>Maschi counts.</span></h1>
+        <figure class="maschi-watch-stage">
+          <div class="maschi-watch">
+            <div class="maschi-watch-case"><img src="../../maschi/media/counter-dual.png" width="324" height="394" fetchpriority="high" alt="Maschi screen with separate counters for rows and repeats"></div>
+          </div>
+        </figure>
+        <p class="maschi-stage-note">Two independent counters</p>
+        <p class="maschi-stage-storage">Saved on your Apple Watch</p>
+      </div>
+      <div class="maschi-product-dock">
+        <p>A row and round counter for knitting and crochet.</p>
         <a class="maschi-product-availability" href="#availability" lang="en">Coming soon</a>
       </div>
-      <figure class="maschi-watch-stage">
-        <picture class="maschi-watch-backdrop">
-          <source media="(max-width: 700px)" srcset="../../maschi/media/wool-studio-720.webp">
-          <img src="../../maschi/media/wool-studio.webp" alt="" fetchpriority="high">
-        </picture>
-        <div class="maschi-watch">
-          <div class="maschi-watch-case"><img src="../../maschi/media/counter-dual.png" width="324" height="394" fetchpriority="high" alt="Maschi screen with separate counters for rows and repeats"></div>
-        </div>
-      </figure>
     </section>
     <section class="maschi-product-section" id="screenshots" aria-labelledby="screenshots-title">
       <h2 id="screenshots-title">How Maschi counts.</h2>
