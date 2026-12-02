@@ -50,9 +50,13 @@ html:has(.maschi-product) {
 }
 
 .maschi-product-hero {
+  --hero-flax: #e8d8ca;
+  --hero-berry: #53343e;
+  --hero-berry-hover: #402731;
   display: grid;
   grid-template-columns: minmax(0, 54fr) minmax(0, 46fr);
   min-height: calc(100svh - 74px);
+  background: var(--hero-flax);
 }
 
 .maschi-hero-copy {
@@ -79,7 +83,7 @@ html:has(.maschi-product) {
 .maschi-hero-copy > p {
   max-width: 39ch;
   margin: 1.55rem 0 1.6rem;
-  color: var(--muted);
+  color: #4b423c;
   font-size: clamp(1.0625rem, 1.5vw, 1.24rem);
 }
 
@@ -99,16 +103,27 @@ html:has(.maschi-product) {
 }
 
 .maschi-main-link {
-  padding: .5rem 1rem;
-  gap: .6rem;
-  border-radius: .35rem;
-  background: var(--brand);
-  color: #fff;
+  padding: .45rem .45rem .45rem .95rem;
+  gap: .65rem;
+  border-radius: 999px;
+  background: var(--hero-berry);
+  color: #fff8f1;
   transition: background-color 160ms ease, transform 160ms ease;
 }
 
-.maschi-main-link:hover {
-  background: #193c2a;
+.maschi-main-link:is(:hover, :focus-visible) {
+  background: var(--hero-berry-hover);
+}
+
+.maschi-main-link-icon {
+  display: grid;
+  place-items: center;
+  flex: 0 0 2rem;
+  width: 2rem;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: #f6e8df;
+  color: var(--hero-berry);
 }
 
 .maschi-main-link svg {
@@ -118,7 +133,7 @@ html:has(.maschi-product) {
 }
 
 .maschi-main-link:is(:hover, :focus-visible) svg {
-  transform: translateX(3px);
+  transform: translateY(2px);
 }
 
 .maschi-main-link:active {
@@ -126,7 +141,7 @@ html:has(.maschi-product) {
 }
 
 .maschi-main-link:focus-visible {
-  outline-color: var(--brand);
+  outline-color: var(--hero-berry);
 }
 
 .maschi-status-link {
