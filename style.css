@@ -1149,20 +1149,42 @@ summary:hover,.nav a:not(.primary):hover {
 
 /* Maschi App Store pages */
 .maschi-page {
-  --bg:#f7f5ed;
-  --text:#111713;
-  --muted:#53645a;
-  --brand:#254a38;
-  --brand-2:#183426;
-  --line:#cbd8cc;
-  --surface:#ddeecf;
-  --dark:#111713;
+  /* Electric Lime, scoped to the six Maschi pages. */
+  --color-background:#f5f3eb;
+  --color-background-secondary:#dce4d5;
+  --color-surface:#fff;
+  --color-surface-inverse:#18231b;
+  --color-text-primary:#202b23;
+  --color-text-secondary:#5d695e;
+  --color-text-on-secondary:var(--color-text-primary);
+  --color-text-inverse:var(--color-background);
+  --color-text-inverse-secondary:var(--color-background-secondary);
+  --color-border:#d0d8ca;
+  --color-border-inverse:color-mix(in srgb,var(--color-text-inverse) 25%,var(--color-surface-inverse));
+  --color-accent:#d4ff00;
+  --color-accent-hover:#bde600;
+  --color-accent-active:#aace00;
+  --color-on-accent:var(--color-text-primary);
+  --color-focus:var(--color-text-primary);
+  --color-focus-inverse:var(--color-text-inverse);
+
+  /* Compatibility aliases for the existing portfolio architecture. */
+  --bg:var(--color-background);
+  --text:var(--color-text-primary);
+  --muted:var(--color-text-secondary);
+  --brand:var(--color-text-primary);
+  --line:var(--color-border);
+  --surface:var(--color-background-secondary);
+  --dark:var(--color-surface-inverse);
   background:var(--bg);
 }
 .maschi-page a:focus-visible,
 .maschi-page summary:focus-visible {
-  outline:3px solid #b6d3c1;
+  outline:3px solid var(--color-focus);
   outline-offset:4px;
+}
+.maschi-page .text-link {
+  text-decoration-color:currentColor;
 }
 .maschi-header {
   min-height:92px;
@@ -1206,7 +1228,7 @@ summary:hover,.nav a:not(.primary):hover {
   text-underline-offset:6px;
 }
 .maschi-language {
-  border:1px solid var(--line);
+  border:1px solid var(--color-text-secondary);
   border-radius:999px;
   padding:.2rem .8rem;
 }
@@ -1249,7 +1271,7 @@ summary:hover,.nav a:not(.primary):hover {
   padding:1.5rem;
   border:1px solid var(--line);
   border-radius:18px;
-  background:#fff9;
+  background:var(--color-surface);
 }
 .maschi-hero-note strong,
 .maschi-hero-note span {
@@ -1314,6 +1336,8 @@ summary:hover,.nav a:not(.primary):hover {
 }
 .maschi-toc a:hover {
   color:var(--brand);
+  text-decoration:underline;
+  text-underline-offset:.2em;
 }
 .maschi-article {
   min-width:0;
@@ -1358,7 +1382,7 @@ summary:hover,.nav a:not(.primary):hover {
   padding:1.5rem;
   border:1px solid var(--line);
   border-radius:16px;
-  background:#fff9;
+  background:var(--color-surface);
 }
 .maschi-step span {
   display:block;
@@ -1412,22 +1436,30 @@ summary:hover,.nav a:not(.primary):hover {
 .maschi-contact {
   padding:clamp(2rem,5vw,3.5rem);
   border-radius:24px;
-  background:var(--brand);
-  color:#f7f5ed;
+  background:var(--color-surface-inverse);
+  color:var(--color-text-inverse);
 }
 .maschi-contact h2 {
-  color:#f7f5ed;
+  color:var(--color-text-inverse);
 }
 .maschi-contact p {
-  color:#ddeecf;
+  color:var(--color-text-inverse-secondary);
 }
 .maschi-contact .btn {
-  border-color:#ddeecf66;
-  background:#ddeecf;
-  color:#111713;
+  border-color:var(--color-accent);
+  background:var(--color-accent);
+  color:var(--color-on-accent);
 }
 .maschi-contact .btn:hover {
-  background:#f7f5ed;
+  border-color:var(--color-accent-hover);
+  background:var(--color-accent-hover);
+}
+.maschi-contact .btn:active {
+  border-color:var(--color-accent-active);
+  background:var(--color-accent-active);
+}
+.maschi-contact a:focus-visible {
+  outline-color:var(--color-focus-inverse);
 }
 .maschi-meta {
   color:var(--muted);
@@ -1444,13 +1476,23 @@ summary:hover,.nav a:not(.primary):hover {
   align-items:center;
   justify-content:space-between;
   gap:1rem;
-  border-top:1px solid var(--line);
-  color:var(--muted);
+  box-shadow:inset 0 1px var(--color-border-inverse);
+  background-color:var(--color-surface-inverse);
+  /* Extend the footer color without changing the container or creating overflow. */
+  border-image:linear-gradient(var(--color-surface-inverse) 0 0) fill 0 / 0 / 0 100vmax;
+  color:var(--color-text-inverse-secondary);
   font-size:.85rem;
 }
 .maschi-footer a {
   text-decoration:underline;
   text-underline-offset:4px;
+}
+.maschi-footer a:hover {
+  color:var(--color-text-inverse);
+  text-decoration-thickness:2px;
+}
+.maschi-page .maschi-footer a:focus-visible {
+  outline-color:var(--color-focus-inverse);
 }
 @media(max-width:780px) {
   .maschi-header {
