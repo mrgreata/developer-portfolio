@@ -36,7 +36,7 @@
   box-shadow: 0 8px 18px #15222014;
 }
 
-.project .project-preview-window > :is(img, picture, .project-preview-sheet) {
+.project .project-preview-window img {
   position: absolute;
   inset: 0 auto auto 0;
   display: block;
@@ -47,32 +47,13 @@
   transition: transform .45s ease-out;
 }
 
-.project .project-preview-window :is(picture, .project-preview-sheet) img {
-  display: block;
-  width: 100%;
-  height: auto;
-  transform: none;
-  box-shadow: none;
-}
-
-.project-preview-sheet > div {
-  padding: clamp(1rem, 7cqw, 2.5rem);
-  background: #f8f9f7;
-  color: #20231f;
-  font-size: clamp(.85rem, 3.5cqw, 1.15rem);
-}
-
-.project-preview-sheet p {
-  margin: .4rem 0 0;
-}
-
-.project:has([data-project-preview-toggle][aria-pressed="true"]) .project-preview-window > :is(img, picture, .project-preview-sheet) {
+.project:has([data-project-preview-toggle][aria-pressed="true"]) .project-preview-window img {
   transform: translateY(min(0px, calc(100cqh - 100%)));
   transition-duration: 3.2s;
 }
 
 @media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
-  .project .thumb--scroll:hover .project-preview-window > :is(img, picture, .project-preview-sheet) {
+  .project .thumb--scroll:hover .project-preview-window img {
     transform: translateY(min(0px, calc(100cqh - 100%)));
     transition-duration: 3.2s;
   }
@@ -105,7 +86,7 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .project .project-preview-window > :is(img, picture, .project-preview-sheet) {
+  .project .project-preview-window img {
     transition: none;
   }
 }
