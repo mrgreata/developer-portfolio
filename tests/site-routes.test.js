@@ -26,6 +26,21 @@ test('every HTML image has a source',()=>{
     }
   }
 });
+test('every portfolio project exposes a scroll preview and local preview assets',()=>{
+  for(const page of ['index.html','en/index.html']){
+    const source=fs.readFileSync(path.join(root,page),'utf8');
+    const projects=[...source.matchAll(/<article class="card project project--([^"]+)">([\s\S]*?)<\/article>/g)];
+    assert.ok(projects.length>2,page+' has a project list');
+    for(const [,name,markup] of projects){
+      assert.match(markup,/class="thumb thumb--scroll"/,name+' preview');
+      assert.match(markup,/<button[^>]+data-project-preview-toggle[^>]+aria-pressed="false"/,name+' preview control');
+      for(const [,asset] of markup.matchAll(/(?:src|srcset)="((?:\.\.\/)?portfolio-previews\/[^"]+)"/g)){
+        assert.ok(fs.existsSync(path.resolve(root,path.dirname(page),asset)),name+' missing preview asset');
+      }
+    }
+    assert.deepEqual(projects.slice(-2).map(([,name])=>name),['maschi','cardwise']);
+  }
+});
 test('partner page includes four collaboration models and an actionable contact path',()=>{
   const page=fs.readFileSync(path.join(root,'partner/index.html'),'utf8');
   assert.ok(page.includes('Gemeinsam Projekte umsetzen'));

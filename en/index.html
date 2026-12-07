@@ -33,7 +33,7 @@
   <link rel="preload" href="../fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="../fonts/cabinet-grotesk-medium.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="../style.css?v=20261107stemplhoverdark" />
-  <link rel="stylesheet" href="../project-previews.css">
+  <link rel="stylesheet" href="../project-previews.css?v=all-projects">
   <script src="../project-previews.js" defer></script>
 
   <!-- Structured Data (SEO) -->
@@ -136,7 +136,10 @@
 
 
           <article class="card project project--stempl">
-            <div class="thumb"><img src="../images/stempl-800.webp" srcset="../images/stempl-800.webp 800w, ../images/stempl.webp 1600w" sizes="(max-width: 600px) calc(100vw - 48px), 832px" alt="stempl. – digital NFC loyalty card on a smartphone and card" loading="lazy" width="1600" height="887"></div>
+            <div class="thumb thumb--scroll" aria-hidden="true">
+              <div class="project-preview-chrome"><i></i><i></i><i></i></div>
+              <div class="project-preview-window"><picture><source srcset="../portfolio-previews/stempl.webp" type="image/webp"><img src="../images/stempl-800.webp" srcset="../images/stempl-800.webp 800w, ../images/stempl.webp 1600w" sizes="(max-width: 600px) calc(100vw - 48px), 832px" alt="stempl. – digital NFC loyalty card on a smartphone and card" loading="lazy" width="1600" height="887"></picture></div>
+            </div>
             <div><span class="tag">Product prototype</span><span class="tag">NFC</span><span class="tag">Next.js</span></div>
             <h3>stempl.</h3><p class="project-scope"><span>Scope</span> Landing page · loyalty-card demo · configurator · merchant dashboard<br><span>Stack</span> Next.js · React · TypeScript</p>
             <p>A product prototype for digital loyalty cards used by local businesses – from the NFC tap to the interactive card and merchant interface.</p>
@@ -145,15 +148,19 @@
               <li>Interactive loyalty-card demo and industry previews</li>
               <li>Multi-step configurator and merchant dashboard as frontend demos</li>
             </ul></details>
-            <div style="display:flex;gap:10px;flex-wrap:wrap">
+            <div class="project-preview-actions">
               <a class="btn" data-track="project" data-section="web" data-label="stempl_live" href="https://stempl.marlongreta1.workers.dev/" target="_blank" rel="noopener">View live</a>
               <a class="btn" data-track="project" data-section="web" data-label="stempl_code" href="https://github.com/mrgreata/stempl" target="_blank" rel="noopener">View code</a>
+              <button type="button" class="btn project-preview-toggle" data-project-preview-toggle aria-pressed="false" aria-label="Scroll stempl. preview" hidden>Scroll preview</button>
             </div>
           </article>
 
           <!-- Web Project 1 -->
           <article class="card project project--carpriceai">
-            <div class="thumb"><img src="../images/carpriceai-640.webp" srcset="../images/carpriceai-640.webp 640w, ../images/carpriceai.webp 1280w" sizes="(max-width: 600px) calc(100vw - 48px), 832px" alt="CarPrice AI – vehicle valuation and dealer dashboard" loading="lazy" width="1280" height="720"></div>
+            <div class="thumb thumb--scroll" aria-hidden="true">
+              <div class="project-preview-chrome"><i></i><i></i><i></i></div>
+              <div class="project-preview-window"><picture><source srcset="../portfolio-previews/carpriceai.webp" type="image/webp"><img src="../images/carpriceai-640.webp" srcset="../images/carpriceai-640.webp 640w, ../images/carpriceai.webp 1280w" sizes="(max-width: 600px) calc(100vw - 48px), 832px" alt="CarPrice AI – vehicle valuation and dealer dashboard" loading="lazy" width="1280" height="720"></picture></div>
+            </div>
 
             <div>
               <span class="tag">AI</span>
@@ -169,15 +176,19 @@
               <li>Landing page, login flow and dashboard direction for dealers</li>
             </ul></details>
 
-            <div style="display:flex;gap:10px;flex-wrap:wrap">
+            <div class="project-preview-actions">
               <a class="btn" href="https://www.carpriceai.de/" target="_blank" rel="noopener">View live</a>
               <a class="btn" href="https://github.com/mrgreata/carpriceAI.com" target="_blank" rel="noopener">View code</a>
+              <button type="button" class="btn project-preview-toggle" data-project-preview-toggle aria-pressed="false" aria-label="Scroll CarPrice AI preview" hidden>Scroll preview</button>
             </div>
           </article>
 
           <!-- Web Project 1 -->
           <article class="card project project--gedichte">
-            <div class="thumb"><img src="../images/gedichte-800.webp" srcset="../images/gedichte-800.webp 800w, ../images/gedichte.webp 1600w" sizes="(max-width: 600px) calc(100vw - 48px), 832px" alt="Der Gute Freund – website for personal poetry" loading="lazy" width="1600" height="883"></div>
+            <div class="thumb thumb--scroll" aria-hidden="true">
+              <div class="project-preview-chrome"><i></i><i></i><i></i></div>
+              <div class="project-preview-window"><div class="project-preview-sheet"><img src="../images/gedichte-800.webp" srcset="../images/gedichte-800.webp 800w, ../images/gedichte.webp 1600w" sizes="(max-width: 600px) calc(100vw - 48px), 832px" alt="Der Gute Freund – website for personal poetry" loading="lazy" width="1600" height="883"><div><strong>Der Gute Freund</strong><p>A website for poems and articles with clear navigation and an interactive quiz.</p></div></div></div>
+            </div>
 
             <div>
               <span class="tag">HTML/CSS</span>
@@ -193,15 +204,19 @@
               <li>Interactive quiz logic as an additional feature</li>
             </ul></details>
 
-            <div style="display:flex;gap:10px;flex-wrap:wrap">
+            <div class="project-preview-actions">
               <a class="btn" href="https://dergutefreund.at/" target="_blank" rel="noopener">View live</a>
               <a class="btn" href="https://github.com/mrgreata/dergutefreund" target="_blank" rel="noopener">View code</a>
+              <button type="button" class="btn project-preview-toggle" data-project-preview-toggle aria-pressed="false" aria-label="Scroll Der Gute Freund preview" hidden>Scroll preview</button>
             </div>
           </article>
 
           <!-- Web Project 2 -->
           <article class="card project project--medics">
-            <div class="thumb"><img src="../images/medics-800.webp" srcset="../images/medics-800.webp 800w, ../images/medics.webp 1600w" sizes="(max-width: 600px) calc(100vw - 48px), 832px" alt="Web Medics – medical practice website" loading="lazy" width="1600" height="902"></div>
+            <div class="thumb thumb--scroll" aria-hidden="true">
+              <div class="project-preview-chrome"><i></i><i></i><i></i></div>
+              <div class="project-preview-window"><picture><source srcset="../portfolio-previews/medics.webp" type="image/webp"><img src="../images/medics-800.webp" srcset="../images/medics-800.webp 800w, ../images/medics.webp 1600w" sizes="(max-width: 600px) calc(100vw - 48px), 832px" alt="Web Medics – medical practice website" loading="lazy" width="1600" height="902"></picture></div>
+            </div>
 
             <div>
               <span class="tag">Vanilla JS</span>
@@ -217,15 +232,19 @@
               <li>SEO basics and clear service pages</li>
             </ul></details>
 
-            <div style="display:flex;gap:10px;flex-wrap:wrap">
+            <div class="project-preview-actions">
               <a class="btn" href="https://mrgreata.github.io/medical-clinic-website/" target="_blank" rel="noopener">View live</a>
               <a class="btn" href="https://github.com/mrgreata/Web-Medics" target="_blank" rel="noopener">View code</a>
+              <button type="button" class="btn project-preview-toggle" data-project-preview-toggle aria-pressed="false" aria-label="Scroll Web Medics preview" hidden>Scroll preview</button>
             </div>
           </article>
 
           <!-- Web Project 3 -->
           <article class="card project project--artmart">
-            <div class="thumb"><img src="../images/artmart-800.webp" srcset="../images/artmart-800.webp 800w, ../images/artmart.webp 1600w" sizes="(max-width: 600px) calc(100vw - 48px), 832px" alt="Artmart – digital art platform" loading="lazy" width="1600" height="814"></div>
+            <div class="thumb thumb--scroll" aria-hidden="true">
+              <div class="project-preview-chrome"><i></i><i></i><i></i></div>
+              <div class="project-preview-window"><div class="project-preview-sheet"><img src="../images/artmart-800.webp" srcset="../images/artmart-800.webp 800w, ../images/artmart.webp 1600w" sizes="(max-width: 600px) calc(100vw - 48px), 832px" alt="Artmart – digital art platform" loading="lazy" width="1600" height="814"><div><strong>Artmart</strong><p>An art catalogue with search, product configuration and a shopping cart.</p></div></div></div>
+            </div>
 
             <div>
               <span class="tag">API</span>
@@ -241,42 +260,55 @@
               <li>Cart and UI logic in the frontend</li>
             </ul></details>
 
-            <div style="display:flex;gap:10px;flex-wrap:wrap">
+            <div class="project-preview-actions">
               <a class="btn" href="https://mrgreata.github.io/artmart-frontend/" target="_blank" rel="noopener">View live</a>
               <a class="btn" href="https://github.com/mrgreata/artmart-frontend" target="_blank" rel="noopener">View code</a>
+              <button type="button" class="btn project-preview-toggle" data-project-preview-toggle aria-pressed="false" aria-label="Scroll Artmart preview" hidden>Scroll preview</button>
             </div>
           </article>
 
 
 
           <article class="card project project--elitecare">
-            <div class="thumb"><img src="../images/elitecare-800.webp" srcset="../images/elitecare-800.webp 800w, ../images/elitecare.webp 1600w" sizes="(max-width: 600px) calc(100vw - 48px), 832px" alt="EliteCare – website preview" loading="lazy" width="1600" height="860"></div>
+            <div class="thumb thumb--scroll" aria-hidden="true">
+              <div class="project-preview-chrome"><i></i><i></i><i></i></div>
+              <div class="project-preview-window"><picture><source srcset="../portfolio-previews/elitecare.webp" type="image/webp"><img src="../images/elitecare-800.webp" srcset="../images/elitecare-800.webp 800w, ../images/elitecare.webp 1600w" sizes="(max-width: 600px) calc(100vw - 48px), 832px" alt="EliteCare – website preview" loading="lazy" width="1600" height="860"></picture></div>
+            </div>
             <div><span class="tag">Business website</span></div>
             <h3>EliteCare</h3>
             <p>Atomy product presentation and personal advice, with a direct path to getting in touch.</p>
-            <div style="display:flex;gap:10px;flex-wrap:wrap">
+            <div class="project-preview-actions">
               <a class="btn" data-track="project" data-section="web" data-label="elitecare_live" href="https://elitecare.at/" target="_blank" rel="noopener">View live</a>
+              <button type="button" class="btn project-preview-toggle" data-project-preview-toggle aria-pressed="false" aria-label="Scroll EliteCare preview" hidden>Scroll preview</button>
             </div>
           </article>
 
           <article class="card project project--satbau">
-            <div class="thumb"><img src="../images/satbau-800.webp" srcset="../images/satbau-800.webp 800w, ../images/satbau.webp 1600w" sizes="(max-width: 600px) calc(100vw - 48px), 832px" alt="SAT Bau – website preview" loading="lazy" width="1600" height="995"></div>
+            <div class="thumb thumb--scroll" aria-hidden="true">
+              <div class="project-preview-chrome"><i></i><i></i><i></i></div>
+              <div class="project-preview-window"><picture><source srcset="../portfolio-previews/satbau.webp" type="image/webp"><img src="../images/satbau-800.webp" srcset="../images/satbau-800.webp 800w, ../images/satbau.webp 1600w" sizes="(max-width: 600px) calc(100vw - 48px), 832px" alt="SAT Bau – website preview" loading="lazy" width="1600" height="995"></picture></div>
+            </div>
             <div><span class="tag">Business website</span></div>
             <h3>SAT Bau</h3>
             <p>Website for a Vienna construction company with a service overview and straightforward project enquiries.</p>
-            <div style="display:flex;gap:10px;flex-wrap:wrap">
+            <div class="project-preview-actions">
               <a class="btn" data-track="project" data-section="web" data-label="satbau_live" href="https://satbau.at/" target="_blank" rel="noopener">View live</a>
+              <button type="button" class="btn project-preview-toggle" data-project-preview-toggle aria-pressed="false" aria-label="Scroll SAT Bau preview" hidden>Scroll preview</button>
             </div>
           </article>
 
           <article class="card project project--kebappreis">
-            <div class="thumb"><img src="../images/kebappreis-800.webp" srcset="../images/kebappreis-800.webp 800w, ../images/kebappreis.webp 1600w" sizes="(max-width: 600px) calc(100vw - 48px), 832px" alt="Kebappreis – map web app with location search and filters" loading="lazy" width="1600" height="957"></div>
+            <div class="thumb thumb--scroll" aria-hidden="true">
+              <div class="project-preview-chrome"><i></i><i></i><i></i></div>
+              <div class="project-preview-window"><picture><source srcset="../portfolio-previews/kebappreis.webp" type="image/webp"><img src="../images/kebappreis-800.webp" srcset="../images/kebappreis-800.webp 800w, ../images/kebappreis.webp 1600w" sizes="(max-width: 600px) calc(100vw - 48px), 832px" alt="Kebappreis – map web app with location search and filters" loading="lazy" width="1600" height="957"></picture></div>
+            </div>
             <div><span class="tag">TypeScript</span><span class="tag">PLpgSQL</span><span class="tag">JavaScript</span><span class="tag">CSS</span></div>
             <h3>Kebappreis</h3>
             <p>Interactive map for comparing kebab prices, with location search, price filters and new stand submissions.</p>
-            <div style="display:flex;gap:10px;flex-wrap:wrap">
+            <div class="project-preview-actions">
               <a class="btn" data-track="project" data-section="web" data-label="kebappreis_live" href="https://kebappreis.at/" target="_blank" rel="noopener">View live</a>
               <a class="btn" data-track="project" data-section="web" data-label="kebappreis_code" href="https://github.com/mrgreata/kebappreis.at" target="_blank" rel="noopener">View code</a>
+              <button type="button" class="btn project-preview-toggle" data-project-preview-toggle aria-pressed="false" aria-label="Scroll Kebappreis preview" hidden>Scroll preview</button>
             </div>
           </article>
 
