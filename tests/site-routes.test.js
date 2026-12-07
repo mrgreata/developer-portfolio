@@ -3,7 +3,7 @@ const assert=require('node:assert/strict');
 const fs=require('node:fs');
 const path=require('node:path');
 const root=path.join(__dirname,'..');
-const cardwiseRoutes=['cardwise/privacy','cardwise/support','en/cardwise/privacy','en/cardwise/support'];
+const cardwiseRoutes=['cardwise','cardwise/privacy','cardwise/support','en/cardwise','en/cardwise/privacy','en/cardwise/support'];
 const pages=['index.html','en/index.html','partner/index.html','ueber-uns/index.html','en/about/index.html','oeffentlicher-bereich/index.html','gemeinden/index.html','leistungen/webentwicklung/index.html','leistungen/webapps/index.html','leistungen/tracking/index.html','projekte/fontwise/index.html','projekte/kebappreis/index.html','maschi/privacy/index.html','maschi/support/index.html','en/maschi/privacy/index.html','en/maschi/support/index.html','404.html'];
 test('public pages have existing local assets, routes and fragment targets',()=>{
   for(const page of [...pages,...cardwiseRoutes.map(route=>route+'/index.html'),'maschi/index.html','en/maschi/index.html']){
@@ -108,6 +108,7 @@ test('language alternates are reciprocal and match the sitemap',()=>{
     ['maschi/index.html','en/maschi/index.html','https://marlongreta.at/maschi/','https://marlongreta.at/en/maschi/'],
     ['maschi/privacy/index.html','en/maschi/privacy/index.html','https://marlongreta.at/maschi/privacy/','https://marlongreta.at/en/maschi/privacy/'],
     ['maschi/support/index.html','en/maschi/support/index.html','https://marlongreta.at/maschi/support/','https://marlongreta.at/en/maschi/support/'],
+    ['cardwise/index.html','en/cardwise/index.html','https://marlongreta.at/cardwise/','https://marlongreta.at/en/cardwise/'],
     ['cardwise/privacy/index.html','en/cardwise/privacy/index.html','https://marlongreta.at/cardwise/privacy/','https://marlongreta.at/en/cardwise/privacy/'],
     ['cardwise/support/index.html','en/cardwise/support/index.html','https://marlongreta.at/cardwise/support/','https://marlongreta.at/en/cardwise/support/']
   ];
